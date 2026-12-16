@@ -1,8 +1,8 @@
 # Webseite – Werringloer Komponentenmanagement
 
 Statische Website (HTML/CSS/JS, kein Framework). **Regional. Smarter. Effizienter.** –
-WK SmartParts, Reverse Engineering & 3D (Scan, Dokumentation, 3D-Druck),
-Softwaremodernisierung und individuelle Power Apps aus Salzgitter.
+WK SmartParts, Reverse Engineering für abgekündigte Software,
+3D-Scan & 3D-Druck (inkl. Dokumentation) und individuelle Power Apps aus Salzgitter.
 
 ## Arbeitsweise
 
