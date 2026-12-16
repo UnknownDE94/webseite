@@ -1,7 +1,8 @@
 # Webseite – Werringloer Komponentenmanagement
 
-Statische Website (HTML/CSS/JS, kein Framework). **Smart. Effizient. Sicher.** –
-technische und digitale Lösungen für Handwerk und Industrie.
+Statische Website (HTML/CSS/JS, kein Framework). **Regional. Smarter. Effizienter.** –
+WK SmartParts, Reverse Engineering für abgekündigte Software,
+3D-Scan & 3D-Druck (inkl. Dokumentation) und individuelle Power Apps aus Salzgitter.
 
 ## Arbeitsweise
 
