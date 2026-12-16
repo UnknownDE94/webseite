@@ -320,6 +320,7 @@ html[data-theme="light"] .btn--primary { background: var(--lime); color: var(--a
 .card h3 + p, .card h3 + ul { margin-top: 10px; }
 .card p { color: var(--ink-2); }
 .card .link-arrow { margin-top: 18px; }
+.card .tile__meta { margin-top: 12px; font-size: 0.85rem; color: var(--ink-3); }
 a.card { display: block; text-decoration: none; transition: border-color 0.2s var(--ease), transform 0.2s var(--ease); }
 a.card:hover { border-color: var(--line-2); transform: translateY(-2px); }
 .card--glass {
@@ -710,7 +711,7 @@ html[data-theme="light"] .kpi--crit .kpi__value { color: #b91c1c; }
 
 /* 13 ─ Footer ─────────────────────────────────────────────────────────── */
 .site-footer { margin-top: 48px; padding: 72px 0 36px; border-top: 1px solid var(--line); background: color-mix(in srgb, var(--bg) 85%, transparent); font-size: 0.92rem; }
-.footer-grid { display: grid; grid-template-columns: minmax(0, 1.4fr) repeat(4, minmax(0, 1fr)); gap: 40px; }
+.footer-grid { display: grid; grid-template-columns: minmax(0, 1.4fr) repeat(3, minmax(0, 1fr)); gap: 40px; }
 .footer-brand p { margin-top: 18px; max-width: 34ch; color: var(--ink-3); }
 .footer-brand address { margin-top: 18px; font-style: normal; color: var(--ink-2); line-height: 1.8; }
 .footer-brand address a { text-decoration: none; }

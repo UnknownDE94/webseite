@@ -4,6 +4,16 @@ Einzige Quelle für offene Punkte der Website. Was hier als **[OFFEN]** steht,
 darf auf der Website nicht als konkrete Aussage erscheinen (siehe Masterplan,
 Abschnitt 49–51).
 
+## Neuausrichtung (vom Inhaber entschieden, 2026-12-16)
+Gilt vor allen älteren Abschnitten unten; wo diese widersprechen, sind sie überholt.
+- Angebot nur noch: **WK SmartParts**, **Reverse Engineering & 3D** (3D-Scan, CAD, 3D-Druck), **Softwaremodernisierung**, **individuelle Power Apps**
+- Scan-Service enthält immer die Dokumentation: Bauteilbild (JPG/PNG) für den ERP-Materialstamm, STL, STEP, technische Zeichnung (PDF)
+- Hauptclaim: Regional. Smarter. Effizienter. (ersetzt „Smart. Effizient. Sicher.“)
+- Schwerpunkt regional: Salzgitter und Region Braunschweig (Braunschweig, Wolfsburg, Wolfenbüttel, Peine, Goslar, Hildesheim)
+- Keine KI-Floskeln, keine KI-Leistungen; KI-Werkstatt entfällt
+- Entfallen: Quick-Check (inkl. „Keine Einsparung, keine Kosten“), WK Material, WK Instandhaltung, WK Finance, WK 3D-Druck (Software), Alternativteile, Obsoleszenz, Handwerk-/Industrie-Seiten, Mobile & Offline, Sicherheit & Betriebsmodelle. Alte URLs leiten per Weiterleitungsseite (noindex) um.
+- [OFFEN] Preise für Scan-Aufträge, 3D-Druck und Power-Apps-Projekte – Website nennt keine Preise, nur „Angebot nach Aufwand“
+
 ## Unternehmensdaten
 - Firmierung: „Werringloer Komponentenmanagement GmbH i. Gr.“ (vom Inhaber bestätigt, 2026-11-02); Registergericht/-nummer nach Eintragung ergänzen
 - Anschrift: Peetzweg 46, 38228 Salzgitter (aus bisherigem Impressum)
