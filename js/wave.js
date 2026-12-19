@@ -43,12 +43,9 @@
   PRESETS.vortex = PRESETS.flow;
   var KEYS = ["amp", "freq", "speed", "pitch", "lift", "alpha", "spread", "glow", "shift"];
 
-  // silver: Farbe der hellen Formanteile (Logo-Silber, Linien)
-  // green: Markengrün des Logos (nicht Limette)
-  var THEMES = {
-    dark:  { base: [0.11, 0.42, 0.26], crest: [0.83, 0.93, 0.37], silver: [0.90, 0.92, 0.91], green: [0.17, 0.55, 0.33], strength: 1.0 },
-    light: { base: [0.05, 0.23, 0.14], crest: [0.36, 0.52, 0.10], silver: [0.22, 0.25, 0.24], green: [0.06, 0.34, 0.19], strength: 0.75 }
-  };
+  // silver: Farbe der helleren Formanteile (Logo-Silber, Linien)
+  // green: Markengrün des Logos
+  var THEME = { base: [0.11, 0.37, 0.27], crest: [0.24, 0.60, 0.45], silver: [0.45, 0.52, 0.48], green: [0.18, 0.49, 0.36], strength: 0.8 };
 
   // Anteil der Punkte, die eine Form bilden (der Rest bleibt als leise Welle)
   var SHAPE_SHARE = 0.38;
@@ -500,19 +497,16 @@
         (h / vh) * 2);
     }
 
-    // --- Farben passend zum Theme -------------------------------------------
+    // --- Farben -------------------------------------------
     var strength = 1;
     function applyTheme() {
-      var theme = doc.getAttribute("data-theme") === "light" ? THEMES.light : THEMES.dark;
+      var theme = THEME;
       gl.uniform3fv(u.uBase, theme.base);
       gl.uniform3fv(u.uCrest, theme.crest);
       gl.uniform3fv(u.uSilver, theme.silver);
       gl.uniform3fv(u.uGreen, theme.green);
       strength = theme.strength;
       requestDraw();
-    }
-    if ("MutationObserver" in window) {
-      new MutationObserver(applyTheme).observe(doc, { attributes: true, attributeFilter: ["data-theme"] });
     }
 
     // --- Maus ----------------------------------------------------------------

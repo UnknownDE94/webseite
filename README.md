@@ -1,8 +1,8 @@
 # Webseite – Werringloer Komponentenmanagement
 
-Statische Website (HTML/CSS/JS, kein Framework). **Regional. Smarter. Effizienter.** –
-WK SmartParts, Reverse Engineering für abgekündigte Software,
-3D-Scan & 3D-Druck (inkl. Dokumentation) und individuelle Power Apps aus Salzgitter.
+Statische Website (HTML/CSS/JS, kein Framework) von Werringloer Komponentenmanagement:
+WK SmartParts, Reverse Engineering für abgekündigte Software, 3D-Scan & 3D-Druck
+(inkl. Dokumentation) und individuelle Power Apps aus Salzgitter.
 
 ## Arbeitsweise
 
@@ -24,19 +24,17 @@ python3 -m http.server 8000        # lokal ansehen: http://localhost:8000
 src/pages/*.html        Seiteninhalte mit Kopfbereich (title, description, nav …)
 src/partials/           head-common, header (Navigation mit Dropdowns), footer,
                         map-de (Deutschlandkarte), sequence-3d
-css/style.css           Designsystem (Tokens, Bausteine, Responsive) – siehe docs/komponenten.md
+css/style.css           Designsystem (Tokens, Bausteine, Responsive)
 js/main.js              Theme, Navigation, Einblendungen, Reiter, App-Showcase,
                         Motivwechsel, Kennzahlen, Rechenbeispiel, Kontaktformular
 js/wave.js              Partikelwelle (WebGL): Zustände, Raumformen, Partikel-Motive
 assets/                 Logo, Linien-Icons (icons.svg, aus tools/visuals/icons.py), Schriften, App-Ansichten (apps/), App-Symbole (apps/icons/, aus tools/visuals/app-icons.py)
 tools/build/            Build-Skript (nur Node-Bordmittel)
 tools/og/               Vorlage + Skript für assets/og-image.jpg
-tools/visuals/          Wellen-Vorschau und Erzeugung der JPEG-Empfehlungen
+tools/visuals/          Wellen-Vorschau, Erzeugung von Icons, Karte und Motiven
 tools/mockups/          App-Ansichten als Vollfenster mit Navigation (shell.js); SmartParts = echte Screens (screens/) in nachgestellter Hülle
 tools/clips/            App-Clips (MP4, Endlosschleife) aus den App-Ansichten → assets/clips/
 tools/remotion/          Remotion-Animationen (npm install, npm run render → assets/clips/teile-ablauf.mp4)
-docs/                   Masterplan, Entscheidungen (offene Punkte!), Komponenten, Empfehlungen
-archive/                Alte Entwürfe, Film/Video (nicht veröffentlicht)
 ```
 
 ## Partikelwelle
@@ -46,14 +44,6 @@ archive/                Alte Entwürfe, Film/Video (nicht veröffentlicht)
 Der Schalter im Header (barrierefreie Ansicht) blendet Welle, Motive und Animationen aus.
 Bei `prefers-reduced-motion` steht alles still; ohne WebGL bleibt der CSS-Hintergrund.
 
-## Offene Punkte
-
-Alle offenen Entscheidungen (Firmierung, Quick-Check-Preis, Produktstatus,
-Betriebsmodelle, Hoster, Analytics, 3D-Partner …) stehen in
-[`docs/entscheidungen.md`](docs/entscheidungen.md). Was dort offen ist, darf auf
-der Website nicht als Fakt erscheinen.
-
 ## Deployment
 
-Vorgesehen für GitHub Pages (`_config.yml` schließt `src`, `tools`, `docs`,
-`archive` aus). Vor Go-live: Impressum und Datenschutz juristisch prüfen.
+Vorgesehen für GitHub Pages (`_config.yml` schließt `src` und `tools` aus). Vor Go-live: Impressum und Datenschutz juristisch prüfen.
