@@ -1,5 +1,5 @@
 // Werringloer Komponentenmanagement – UI-Helfer (kein Framework, kein Build-Schritt)
-// Theme · Navigation (Dropdowns, mobil als Akkordeon) · Einblendungen · Prozessweg
+// Navigation (Dropdowns, mobil als Akkordeon) · Einblendungen · Prozessweg
 // · Reiter · App-Showcase · Motivwechsel · Kennzahlen · Rechenbeispiel
 // · Lesefortschritt · Kontaktformular
 
@@ -19,33 +19,6 @@ document.addEventListener("DOMContentLoaded", function () {
   var each = function (selector, fn, root) {
     Array.prototype.forEach.call((root || document).querySelectorAll(selector), fn);
   };
-
-  // --- Theme (hell/dunkel), seitenübergreifend gespeichert -----------------
-  var themeToggle = document.querySelector(".theme-toggle");
-  var applyTheme = function (theme) {
-    doc.setAttribute("data-theme", theme);
-    if (themeToggle) {
-      var dark = theme !== "light";
-      themeToggle.setAttribute("aria-pressed", dark ? "false" : "true");
-      themeToggle.setAttribute("aria-label", dark ? "Hellen Modus aktivieren" : "Dunklen Modus aktivieren");
-      var use = themeToggle.querySelector("use");
-      if (use) {
-        use.setAttribute("href", "assets/icons.svg#" + (dark ? "sun" : "moon"));
-      }
-    }
-  };
-  applyTheme(doc.getAttribute("data-theme") === "light" ? "light" : "dark");
-  if (themeToggle) {
-    themeToggle.addEventListener("click", function () {
-      var next = doc.getAttribute("data-theme") === "light" ? "dark" : "light";
-      try {
-        window.localStorage.setItem("theme", next);
-      } catch (error) {
-        // Ohne Speicher gilt die Wahl nur für diese Seite.
-      }
-      applyTheme(next);
-    });
-  }
 
   // --- Barrierefreie Ansicht -------------------------------------------------
   var a11yToggle = document.querySelector(".a11y-toggle");

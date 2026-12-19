@@ -3,6 +3,4 @@ exclude:
   - README.md
   - tools
   - src
-  - archive
-  - docs
   - "*.dc.html"
