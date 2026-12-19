@@ -423,15 +423,15 @@ a.tile:hover .icon { color: var(--accent); }
   width: 100%;
   min-height: 46px;
   padding: 11px 14px;
-  border: 1px solid var(--line-2);
+  border: 1px solid #6f8a63;
   border-radius: 10px;
-  background: color-mix(in srgb, var(--bg) 60%, transparent);
+  background: #ffffff;
   color: var(--ink);
   font: inherit;
   font-size: 0.95rem;
 }
 .field textarea { min-height: 130px; resize: vertical; }
-.field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 22%, transparent); }
+.field input:focus, .field select:focus, .field textarea:focus { outline: 2px solid transparent; border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 22%, transparent); }
 .field-check { display: flex; gap: 10px; align-items: flex-start; font-size: 0.86rem; color: var(--ink-2); }
 .field-check input { margin-top: 3px; accent-color: var(--green-3); }
 .form-status { display: none; padding: 12px 14px; border-radius: 10px; font-size: 0.9rem; }
@@ -723,7 +723,7 @@ html[data-theme="light"] :focus-visible { outline-color: var(--green-2); }
 
 /* App-Symbole (assets/apps/icons, erzeugt mit tools/visuals/app-icons.py) */
 .app-mark { display: inline-flex; align-items: center; gap: 14px; margin: 0 0 20px; font-family: var(--font-mono); font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-2); }
-.app-mark img { width: 72px; height: auto; filter: drop-shadow(0 8px 22px rgba(0, 0, 0, 0.45)); }
+.app-mark img { width: 72px; height: auto; filter: drop-shadow(0 4px 10px rgba(28, 42, 34, 0.14)); }
 .nav-panel a.nav-app { display: grid; grid-template-columns: 40px minmax(0, 1fr); column-gap: 12px; align-items: center; }
 .nav-panel a.nav-app img { grid-row: span 2; width: 40px; height: auto; }
 .nav-panel a.nav-app strong, .nav-panel a.nav-app small { grid-column: 2; }
@@ -869,7 +869,7 @@ html[data-a11y="on"] .clickdemo__laser { animation: none; top: 50%; }
 .selftest__list li + li { border-top: 1px solid var(--line); }
 .selftest__list label { display: grid; grid-template-columns: 30px minmax(0, 1fr); gap: 4px 16px; padding: 18px 0; cursor: pointer; }
 .selftest__list input { position: absolute; opacity: 0; pointer-events: none; }
-.selftest__box { grid-row: span 2; width: 22px; height: 22px; margin-top: 2px; border: 1.5px solid var(--line-2); border-radius: 6px; display: grid; place-items: center; transition: background-color 0.2s, border-color 0.2s; }
+.selftest__box { grid-row: span 2; width: 22px; height: 22px; margin-top: 2px; border: 1.5px solid #6f8a63; border-radius: 6px; display: grid; place-items: center; transition: background-color 0.2s, border-color 0.2s; }
 .selftest__list input:checked + .selftest__box { background: var(--primary); border-color: var(--primary); }
 .selftest__list input:checked + .selftest__box::after { content: ""; width: 10px; height: 6px; border-left: 2px solid var(--accent-ink); border-bottom: 2px solid var(--accent-ink); transform: rotate(-45deg) translate(1px, -1px); }
 .selftest__list input:focus-visible + .selftest__box { outline: 2px solid var(--primary); outline-offset: 3px; }
@@ -1569,3 +1569,13 @@ body { font-size: 1.0625rem; line-height: 1.7; }
 
 /* Hero-Überschrift: längerer Claim, daher etwas kleiner und mit mehr Zeilenabstand */
 .display { font-size: clamp(2.3rem, 4.8vw, 4rem); line-height: 1.06; letter-spacing: -0.03em; }
+
+/* Druck: alle Inhalte sichtbar, ohne Hintergrundeffekte */
+@media print {
+  .js [data-anim], .js [data-stagger] > *, .js [data-anim]:not(.in) * { opacity: 1 !important; transform: none !important; transition: none !important; animation: none !important; }
+  .js .riskflow[data-anim]:not(.in) .riskflow__wire path { stroke-dashoffset: 0 !important; }
+  .js .spectrum[data-anim]:not(.in) .spectrum__bar { transform: none !important; }
+  canvas, .wave, .site-header, .m-cta, .a11y-toggle { display: none !important; }
+  body { background: #fff !important; font-size: 11pt; }
+  a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 0.85em; }
+}
