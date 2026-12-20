@@ -25,7 +25,7 @@
   <link rel="preload" href="assets/fonts/archivo-wdth.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="assets/fonts/inter-wght.woff2" as="font" type="font/woff2" crossorigin />
   <script>(function(d){d.classList.add("js");d.setAttribute("data-theme","light");try{if(localStorage.getItem("a11y")==="on")d.setAttribute("data-a11y","on")}catch(e){}})(document.documentElement);</script>
-  <link rel="stylesheet" href="css/style.css?v=2026-65" />
+  <link rel="stylesheet" href="css/style.css?v=2026-66" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -51,7 +51,7 @@
       </a>
       <nav aria-label="Hauptnavigation" class="nav-main">
         <ul class="nav-menu" id="hauptmenue">
-          <li class="nav-cta-mobile"><a class="btn btn--primary btn--block" href="kontakt.html">Anfrage stellen</a></li>
+          <li class="nav-cta-mobile"><a class="btn btn--primary btn--block" href="kontakt.html">Unverbindliche Anfrage</a></li>
           <li><a class="nav-link" href="index.html" aria-current="page">Start</a></li>
           <li class="has-panel">
             <button class="nav-link" type="button" aria-expanded="false" aria-controls="menu-leistungen">Leistungen <svg class="icon chev" aria-hidden="true"><use href="assets/icons.svg#chev-down"/></svg></button>
@@ -67,7 +67,7 @@
         </ul>
       </nav>
       <div class="nav-actions">
-        <a class="btn btn--primary btn--sm" href="kontakt.html">Anfrage stellen</a>
+        <a class="btn btn--primary btn--sm" href="kontakt.html">Unverbindliche Anfrage</a>
         <button class="icon-btn a11y-toggle" type="button" aria-pressed="false" aria-label="Barrierefreie Ansicht einschalten: Wellen, Partikel-Grafiken und Animationen ausblenden" title="Barrierefreie Ansicht"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#waves-off"/></svg></button>
         <button class="icon-btn nav-toggle" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="hauptmenue"><span></span></button>
       </div>
@@ -85,7 +85,7 @@
             <p class="hero__sub">Fehlende Ersatzteile, unübersichtliche Daten, veraltete Software: Wir kennen die Zeitfresser aus dem Industriealltag und beheben sie.</p>
             <p class="lead"><strong>Heute anrufen, morgen vor Ort, kurzfristig umgesetzt.</strong></p>
             <div class="actions">
-              <a class="btn btn--primary" href="kontakt.html">Anfrage stellen</a>
+              <a class="btn btn--primary" href="kontakt.html">Unverbindliche Anfrage</a>
               <a class="btn btn--secondary" href="leistungen.html">Leistungen ansehen</a>
             </div>
           </div>
@@ -171,19 +171,26 @@
           <h2>Was uns von klassischer Prozessberatung unterscheidet.</h2>
           <p class="lead">Wir setzen beim konkreten Arbeitsproblem an, nicht bei der ganzen Organisation.</p>
         </div>
-        <div class="table-wrap" data-anim>
-          <table class="table table--vergleich">
-            <caption class="visually-hidden">Vergleich: klassische Prozessberatung und unser Ansatz</caption>
-            <thead>
-              <tr><th scope="col"></th><th scope="col">Klassische Prozessberatung</th><th scope="col">Unser Ansatz</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>Gegenstand</td><td>Ganze Prozesse</td><td>Konkrete Probleme im Arbeitsalltag</td></tr>
-              <tr><td>Ergebnis</td><td>Optimierungskonzepte</td><td>Direkt nutzbare Werkzeuge</td></tr>
-              <tr><td>Übergabe</td><td>Handlungsempfehlungen</td><td>Umgesetzte Lösung</td></tr>
-              <tr><td>Erfolgsmaß</td><td>Prozesskennzahlen</td><td>Spürbare Arbeitserleichterung</td></tr>
-            </tbody>
-          </table>
+        <div class="vgl" data-stagger>
+          <div class="vgl__card">
+            <h3>Klassische Prozessberatung</h3>
+            <ul>
+              <li>Ganze Prozesse</li>
+              <li>Optimierungskonzepte</li>
+              <li>Handlungsempfehlungen</li>
+              <li>Prozesskennzahlen</li>
+            </ul>
+          </div>
+          <div class="vgl__card vgl__card--wir">
+            <span class="vgl__tag">Unser Ansatz</span>
+            <h3>Direkt aus der Praxis</h3>
+            <ul>
+              <li>Konkrete Probleme im Arbeitsalltag</li>
+              <li>Direkt nutzbare Werkzeuge</li>
+              <li>Umgesetzte Lösung</li>
+              <li>Spürbare Arbeitserleichterung</li>
+            </ul>
+          </div>
         </div>
         <p class="note table-hint">Vereinfachte Gegenüberstellung. Wo eine Prozessanalyse sinnvoll ist, sagen wir das.</p>
       </div>
@@ -259,7 +266,7 @@
                 <li>Angebot mit klarem Umfang vor dem Start</li>
               </ul>
               <div class="actions">
-                <a class="btn btn--primary" href="kontakt.html">Anfrage stellen</a>
+                <a class="btn btn--primary" href="kontakt.html">Unverbindliche Anfrage</a>
                 <a class="btn btn--secondary" href="tel:+491602776512">0160 277 65 12</a>
               </div>
             </div>
@@ -316,11 +323,11 @@
     </div>
   </footer>
 <div class="m-cta" role="complementary" aria-label="Schnellkontakt">
-  <a class="btn btn--primary" href="kontakt.html">Anfrage stellen</a>
+  <a class="btn btn--primary" href="kontakt.html">Unverbindliche Anfrage</a>
   <a class="m-cta__tel" href="tel:+491602776512" aria-label="Anrufen: +49 160 277 65 12"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#phone"/></svg></a>
 </div>
 
-  <script src="js/main.js?v=2026-65"></script>
-  <script src="js/wave.js?v=2026-65" defer></script>
+  <script src="js/main.js?v=2026-66"></script>
+  <script src="js/wave.js?v=2026-66" defer></script>
 </body>
 </html>
