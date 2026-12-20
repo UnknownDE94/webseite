@@ -20,30 +20,31 @@
   --bg: #ffffff;
   --bg-2: #ffffff;
   --surface: #ffffff;
-  --surface-2: #f0f5e6;
-  --line: #d2dfbc;
-  --line-2: #a9bf93;
+  --lg: #8ccba0;
+  --surface-2: color-mix(in srgb, var(--lg) 12%, #ffffff);
+  --line: color-mix(in srgb, var(--lg) 45%, #ffffff);
+  --line-2: var(--lg);
   --ink: #1c2a22;
   --ink-2: #4a5a4f;
   --ink-3: #5b6a60;
-  --green: #1e5b40;
-  --green-2: #2e7d5b;
-  --green-3: #3d9a73;
-  --primary: #2e7d5b;
-  --primary-hover: #256b4c;
-  --primary-soft: #e6efd6;
-  --accent: var(--primary);
-  --accent-ink: #ffffff;
+  --green: var(--lg);
+  --green-2: var(--lg);
+  --green-3: var(--lg);
+  --primary: var(--lg);
+  --primary-hover: color-mix(in srgb, var(--lg) 82%, #1c2a22);
+  --primary-soft: color-mix(in srgb, var(--lg) 22%, #ffffff);
+  --accent: var(--lg);
+  --accent-ink: #1c2a22;
   --silver: #8a968f;
   --ok: #15803d;
   --warn: #b45309;
   --crit: #b91c1c;
 
   --glass-bg: rgba(255, 255, 255, 0.92);
-  --glass-line: rgba(46, 125, 91, 0.16);
+  --glass-line: rgba(140, 203, 160, 0.4);
   --glass-blur: 14px;
   --shadow: 0 18px 44px rgba(28, 60, 40, 0.1);
-  --glow: 0 0 0 1px rgba(46, 125, 91, 0.25), 0 0 24px rgba(46, 125, 91, 0.12);
+  --glow: 0 0 0 1px rgba(140, 203, 160, 0.5), 0 0 24px rgba(140, 203, 160, 0.25);
 
   --radius-sm: 8px;
   --radius: 14px;
@@ -1602,3 +1603,68 @@ body, .site-header, .site-footer { background-color: #ffffff; }
 }
 svg.icon { color: var(--primary); }
 .btn svg.icon, .btn--primary svg.icon { color: currentColor; }
+
+
+/* Nur noch das helle Grün (Logo ausgenommen): Text bleibt dunkel, Grün trägt Flächen, Linien und Icons --- */
+.accent,
+.prose a,
+.nav-panel .nav-all a,
+.btn--secondary,
+.link-arrow,
+.tile .tile__meta,
+.svcapp__svc .tile__meta,
+.matrix li > span:nth-child(2),
+.matrix a,
+.callout__label,
+.process__steps li.is-active h3,
+.sequence li + li::before,
+.contact-row a:hover,
+.audience .arrow,
+.calc-field output,
+.calc-figures > div:first-child dd,
+.footer-brand address a:hover,
+.segment__head span,
+.persona,
+html[data-theme="light"] .persona,
+.role__go,
+html[data-theme="light"] .role__go,
+.selftest__score,
+.riskflow__core strong,
+.nextsteps li::before,
+.morph__steps li::before,
+.balance__node strong,
+.keylist li::before,
+.phases > li.is-active::before,
+.phases > li.is-active h3,
+.tree__branches ul a,
+.chain li.is-active span,
+.card__num,
+.table--status td a:hover,
+.family__name small,
+.eco-node small,
+.eco-link,
+.form-hint a,
+.guarantee__title em,
+html[data-theme="light"] .guarantee__title em,
+.table--vergleich thead th:last-child,
+.hero__copy .lead strong,
+.eyebrow,
+.hero__copy .lead strong,
+.guarantee__title em { color: var(--ink); }
+.link-arrow, .prose a, .matrix a, .tree__branches ul a, .form-hint a, .nav-panel .nav-all a { text-decoration: underline; text-decoration-color: var(--lg); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.btn--primary { color: var(--accent-ink); }
+.btn--secondary { border-color: var(--lg); color: var(--ink); }
+.btn--secondary:hover { background: var(--primary-soft); }
+.hero__copy .lead strong { background: linear-gradient(transparent 62%, color-mix(in srgb, var(--lg) 60%, transparent) 62%); }
+input, select, textarea, .selftest__box { border-color: var(--silver) !important; }
+.table--vergleich thead th:last-child { background: var(--primary-soft); }
+html[data-theme="light"] .guarantee > .icon { background: var(--lg); color: var(--ink); }
+.clickdemo__btn { background: var(--lg); color: var(--ink); }
+.clickdemo__btn:hover { background: var(--primary-hover); }
+.clickdemo__steps i.on { background: var(--lg); }
+.clickdemo__check { background: var(--lg); color: var(--ink); }
+.clickdemo__photo { color: var(--ink); border-color: var(--lg); }
+.clickdemo__opts button:hover { border-color: var(--lg); background: var(--primary-soft); }
+svg.icon, .tile .icon, .card > .icon, .hero-points .icon, .contact-row .icon, .info-card .icon, .worlds h3 .icon { color: var(--lg) !important; }
+.btn svg.icon { color: currentColor !important; }
+.icon { stroke-width: 1.9; }

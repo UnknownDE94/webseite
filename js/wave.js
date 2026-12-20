@@ -45,7 +45,7 @@
 
   // silver: Farbe der helleren Formanteile (Logo-Silber, Linien)
   // green: Markengrün des Logos
-  var THEME = { base: [0.11, 0.37, 0.27], crest: [0.24, 0.60, 0.45], silver: [0.45, 0.52, 0.48], green: [0.18, 0.49, 0.36], strength: 0.8 };
+  var THEME = { base: [0.55, 0.80, 0.63], crest: [0.55, 0.80, 0.63], silver: [0.45, 0.52, 0.48], green: [0.55, 0.80, 0.63], strength: 1.0 };
 
   // Anteil der Punkte, die eine Form bilden (der Rest bleibt als leise Welle)
   var SHAPE_SHARE = 0.38;
