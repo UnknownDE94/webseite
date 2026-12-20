@@ -1709,3 +1709,4 @@ svg.icon, .tile .icon, .card > .icon, .hero-points .icon, .contact-row .icon, .i
 .btn--secondary:hover { background: transparent; }
 @media (prefers-reduced-motion: reduce) { .btn::before, .btn--secondary::after, .icon-btn::before, .m-cta__tel::before { transition: none; } }
 @media (max-width: 720px) { .hero__copy .actions .btn--primary { display: none; } }
+@media (max-width: 720px) { .closing .actions .btn--primary { display: none; } }
