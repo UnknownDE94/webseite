@@ -453,7 +453,7 @@
       });
     }
     function rectOf(slot) {
-      return rects.get(slot) || slot.getBoundingClientRect();
+      return slot.getBoundingClientRect();
     }
 
     function nearestSlot() {
@@ -466,7 +466,7 @@
           return;
         }
         var dist = Math.abs(r.top + r.height / 2 - vh / 2) / vh;
-        var strength = 1 - Math.min(1, Math.max(0, (dist - 0.22) / 0.45));
+        var strength = 1 - Math.min(1, Math.max(0, (dist - 0.32) / 0.6));
         if (strength > bestStrength) {
           bestStrength = strength;
           best = slot;
@@ -542,7 +542,7 @@
         return;
       }
       framesSinceCheck = 0;
-      if (avgFrame > 24) {
+      if (avgFrame > 34) {
         var next = QUALITY_STEPS.filter(function (q) { return q < quality - 0.001; })[0];
         if (next) {
           quality = next;
