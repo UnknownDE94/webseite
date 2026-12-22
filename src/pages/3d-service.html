@@ -16,18 +16,13 @@ group: leistungen
       <div class="container">
         <div class="page-hero__grid">
           <div data-stagger>
-            <nav class="breadcrumb" aria-label="Brotkrumen"><a href="index.html">Start</a> / <a href="leistungen.html">Leistungen</a> / <span aria-current="page">3D-Scan &amp; 3D-Druck</span></nav>
+            <nav class="breadcrumb" aria-label="Brotkrumen"><a href="index.html">Start</a> / <a href="leistungen.html">Leistungen</a> / <span aria-current="page">3D-Scan und 3D-Druck</span></nav>
             <h1>Vom Bauteil zur Zeichnung und zum gedruckten Teil.</h1>
             <p class="lead">Ersatzteil nicht lieferbar, Zeichnung fehlt, Hersteller weg? Wir scannen das Bauteil, bauen ein CAD-Modell und liefern die Unterlagen für Einkauf und Fertigung.</p>
             <div class="actions">
               <a class="btn btn--primary" href="kontakt.html?thema=scan">Bauteil anfragen</a>
               <a class="btn btn--secondary" href="#dokumentation">Was Sie erhalten</a>
             </div>
-            <ul class="chips mt-lg" aria-label="Alles im eigenen Haus">
-              <li>Scan im eigenen Haus</li>
-              <li>CAD im eigenen Haus</li>
-              <li>Druck im eigenen Haus</li>
-            </ul>
           </div>
         </div>
       </div>
@@ -40,21 +35,13 @@ group: leistungen
           <h2>Im Scan-Service enthalten: die komplette Dokumentation.</h2>
           <p class="lead">Kein Aufpreis für einzelne Dateien. Jeder Scan-Auftrag endet mit vier Ergebnissen, sauber benannt und für Ihre Ablage vorbereitet.</p>
         </div>
-        <div class="table-wrap" data-anim>
-          <table class="table">
-            <caption class="visually-hidden">Ergebnisse eines Scan-Auftrags</caption>
-            <thead>
-              <tr><th scope="col">Ergebnis</th><th scope="col">Format</th><th scope="col">Wofür Sie es nutzen</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>Bauteilbild</td><td>JPG oder PNG</td><td>Als Bild im Materialstamm Ihres ERP. Lager und Instandhaltung erkennen das Teil, ohne die Schublade zu öffnen.</td></tr>
-              <tr><td>STL-Datei</td><td>STL</td><td>Netzmodell für den 3D-Druck und zur Ansicht in kostenlosen Viewern.</td></tr>
-              <tr><td>STEP-Datei</td><td>STEP</td><td>Volumenmodell zur Weiterarbeit in gängigen CAD-Programmen, etwa für Änderungen oder eine Fertigung beim Zerspaner.</td></tr>
-              <tr><td>Technische Zeichnung</td><td>PDF</td><td>Ansichten und Maße für Anfragen beim Lieferanten, für die Werkstatt und für Ihr Archiv.</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="note table-hint">Andere Austauschformate auf Anfrage.</p>
+        <ul class="zeilen" data-stagger>
+          <li><strong>Bauteilbild (JPG oder PNG)</strong><span>Für den Materialstamm Ihres ERP. Lager und Instandhaltung erkennen das Teil, ohne die Schublade zu öffnen.</span></li>
+          <li><strong>STL-Datei</strong><span>Netzmodell für den 3D-Druck und zur Ansicht in kostenlosen Viewern.</span></li>
+          <li><strong>STEP-Datei</strong><span>Volumenmodell zur Weiterarbeit in gängigen CAD-Programmen, etwa für Änderungen oder die Fertigung beim Zerspaner.</span></li>
+          <li><strong>Technische Zeichnung (PDF)</strong><span>Ansichten und Maße für Anfragen beim Lieferanten, für die Werkstatt und für Ihr Archiv.</span></li>
+        </ul>
+        <p class="note">Andere Austauschformate auf Anfrage.</p>
       </div>
     </section>
 
@@ -65,17 +52,46 @@ group: leistungen
           <h2>So läuft ein Auftrag.</h2>
           <p class="lead">Am Ende steht nicht automatisch ein Druckteil. Ob Druck, Zerspaner oder Lieferant: Sie entscheiden mit den Unterlagen.</p>
         </div>
-        <div class="process">
-          <ol class="process__steps" style="--steps:5">
-            <li><h3>Bauteil übergeben</h3><p>Vorbeibringen oder schicken. Dazu: Einsatz, Belastung, kritische Maße.</p></li>
-            <li><h3>Scannen</h3><p>Die Geometrie wird mit dem 3D-Scanner erfasst.</p></li>
-            <li><h3>Modell aufbauen</h3><p>CAD-Modell aus den Scandaten. Verschlissene oder gebrochene Stellen werden rekonstruiert.</p></li>
-            <li><h3>Dokumentieren</h3><p>Bauteilbild, STL, STEP und technische Zeichnung.</p></li>
-            <li><h3>Drucken, wenn sinnvoll</h3><p>Prototyp oder Ersatzteil im FDM-Druck, nach technischer Prüfung.</p></li>
-          </ol>
-        </div>
+        <ol class="ablauf ablauf--5" data-stagger>
+          <li>
+            <span class="ablauf__zahl" aria-hidden="true">1</span>
+            <h3>Übergeben</h3>
+            <p>Teil vorbeibringen oder schicken. Dazu Einsatz, Belastung und kritische Maße.</p>
+          </li>
+          <li>
+            <span class="ablauf__zahl" aria-hidden="true">2</span>
+            <h3>Scannen</h3>
+            <p>Der 3D-Scanner erfasst die Geometrie.</p>
+          </li>
+          <li>
+            <span class="ablauf__zahl" aria-hidden="true">3</span>
+            <h3>Modellieren</h3>
+            <p>CAD-Modell aus den Scandaten. Verschlissene Stellen werden rekonstruiert.</p>
+          </li>
+          <li>
+            <span class="ablauf__zahl" aria-hidden="true">4</span>
+            <h3>Dokumentieren</h3>
+            <p>Bauteilbild, STL, STEP und technische Zeichnung.</p>
+          </li>
+          <li>
+            <span class="ablauf__zahl" aria-hidden="true">5</span>
+            <h3>Drucken</h3>
+            <p>Wenn sinnvoll: Prototyp oder Ersatzteil, nach technischer Prüfung.</p>
+          </li>
+        </ol>
         <div class="mt-lg" data-anim>
           <div class="window clip"><div class="window-bar"><i></i><i></i><i></i><span>Vom Originalteil zum 3D-Druck</span></div><video class="clip__video clip__video--wide" muted playsinline loop preload="none" poster="assets/clips/teile-ablauf-poster.webp" width="1280" height="720" aria-label="Animation in vier Schritten: Originalteil, 3D-Scan als Punktwolke, CAD-Modell mit Bemaßung, 3D-Druck" data-clip><source src="assets/clips/teile-ablauf.mp4" type="video/mp4" /></video><button class="clip__toggle" type="button" aria-label="Animation anhalten" data-clip-toggle><svg viewBox="0 0 24 24" aria-hidden="true"><path class="pause" d="M8 5v14M16 5v14"/><path class="play" d="M8 5l11 7-11 7z"/></svg></button></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Zusage -->
+    <section class="zusage" data-wave="flat">
+      <div class="container zusage__grid" data-stagger>
+        <h2>Scan, CAD und Druck im eigenen&nbsp;Haus.</h2>
+        <div>
+          <p>Scanner, CAD-Arbeitsplatz und 3D-Drucker stehen in Salzgitter. Sie haben einen Ansprechpartner, vom Scan bis zum gedruckten Teil.</p>
+          <a class="btn btn--dunkel" href="kontakt.html?thema=scan">Bauteil anfragen</a>
         </div>
       </div>
     </section>
@@ -85,7 +101,7 @@ group: leistungen
       <div class="container">
         <div class="split split--top">
           <div class="section-head mt-0" data-stagger>
-            <h2>3D-Druck im eigenen Haus.</h2>
+            <h2>Drucken, was sich drucken lässt.</h2>
             <p class="lead">Wir drucken im FDM-Verfahren. Entweder aus unserem eigenen Scan oder direkt nach Ihren vorhandenen STL- oder STEP-Daten.</p>
             <p class="note" style="margin-top:18px">Welcher Werkstoff passt, hängt von Last, Temperatur und Umgebung ab. Das klären wir vor dem Druck.</p>
           </div>

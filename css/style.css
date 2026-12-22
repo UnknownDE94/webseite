@@ -203,7 +203,7 @@ h4 { font-size: 1rem; }
   transition: color 0.2s var(--ease), background-color 0.2s var(--ease);
 }
 .nav-link:hover, .nav-link[aria-current="page"], .nav-link[aria-expanded="true"], .nav-menu > li.is-current > .nav-link { color: var(--ink); background: var(--surface-2); }
-.nav-link .chev { width: 10px; height: 10px; transition: transform 0.2s var(--ease); }
+.nav-link .chev { --icon-w: 3; width: 11px; height: 11px; color: var(--ink) !important; transition: transform 0.2s var(--ease); }
 .nav-link[aria-expanded="true"] .chev { transform: rotate(180deg); }
 .nav-panel {
   position: absolute;
@@ -597,6 +597,7 @@ html[data-theme="light"] .form-status.error { color: #b91c1c; }
 .region { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr); gap: 48px; align-items: center; }
 .region__map { position: relative; max-width: 480px; margin-left: auto; }
 .region__map svg { width: 100%; height: auto; }
+.region__map .map-umriss { fill: none; stroke: color-mix(in srgb, var(--lg) 45%, transparent); stroke-width: 1; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
 .region__map .map-dot { fill: color-mix(in srgb, var(--accent) 22%, transparent); }
 .region__map .map-dot--ns { fill: color-mix(in srgb, var(--accent) 70%, transparent); }
 .region__map .map-glow { fill: color-mix(in srgb, var(--primary) 18%, transparent); }
@@ -1698,7 +1699,10 @@ svg.icon, .tile .icon, .card > .icon, .hero-points .icon, .contact-row .icon, .i
 .vgl__card--wir li { position: relative; padding-left: 34px; border-top-color: color-mix(in srgb, var(--lg) 45%, #fff); color: var(--ink); font-weight: 600; font-size: 1.05rem; }
 .vgl__card--wir li::before { content: "✓"; position: absolute; left: 0; top: 50%; transform: translateY(-50%); display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: var(--lg); color: var(--ink); font-size: 0.75rem; font-weight: 800; }
 .vgl__tag { position: absolute; top: -15px; left: 30px; padding: 6px 16px; border-radius: 999px; background: var(--lg); color: var(--ink); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.04em; }
-@media (max-width: 860px) { .vgl { grid-template-columns: minmax(0, 1fr); gap: 28px; } .vgl__card { padding: 24px 22px; } .vgl__card--wir { padding-top: 32px; } }
+.vgl--gleich { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.vgl--gleich .vgl__card h3 { font-size: 1.25rem; color: var(--ink); }
+.vgl__card a { color: var(--ink); text-decoration-color: var(--lg); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+@media (max-width: 860px) { .vgl, .vgl--gleich { grid-template-columns: minmax(0, 1fr); gap: 28px; } .vgl__card { padding: 24px 22px; } .vgl__card--wir { padding-top: 32px; } }
 
 /* Buttons: Glanz-Gleiteffekt und Füllung */
 .btn, .icon-btn, .m-cta__tel { position: relative; isolation: isolate; overflow: hidden; }
@@ -1724,6 +1728,25 @@ svg.icon, .tile .icon, .card > .icon, .hero-points .icon, .contact-row .icon, .i
 .ablauf__zahl { display: block; margin-left: -0.05em; font-family: var(--font-display); font-size: 8.5rem; font-weight: 600; line-height: 1; letter-spacing: -0.05em; color: var(--ink); }
 .ablauf h3 { margin: 12px 0 8px; }
 .ablauf p { color: var(--ink-2); }
+.ablauf--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 36px; }
+.ablauf--5 { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 28px; }
+.ablauf--4 li:nth-child(2) { margin-top: 32px; }
+.ablauf--4 li:nth-child(3) { margin-top: 64px; }
+.ablauf--4 li:nth-child(4) { margin-top: 96px; }
+.ablauf--5 li:nth-child(2) { margin-top: 24px; }
+.ablauf--5 li:nth-child(3) { margin-top: 48px; }
+.ablauf--5 li:nth-child(4) { margin-top: 72px; }
+.ablauf--5 li:nth-child(5) { margin-top: 96px; }
+.ablauf--4 .ablauf__zahl { font-size: 7rem; }
+.ablauf--5 .ablauf__zahl { font-size: 5.8rem; }
+.ablauf + .note, .zeilen + .note { margin-top: 40px; }
+
+/* Wie die Leistungszeilen der Startseite, aber ohne Link */
+.zeilen { list-style: none; margin: 0; padding: 0; border-top: 1.5px solid var(--ink); }
+.zeilen.mt-lg { margin-top: 56px; }
+.zeilen li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: 6px 40px; align-items: baseline; padding: 22px 0; border-bottom: 1px solid var(--line); }
+.zeilen strong { font-family: var(--font-display); font-size: clamp(1.15rem, 1.9vw, 1.4rem); font-weight: 600; line-height: 1.25; letter-spacing: -0.015em; color: var(--ink); }
+.zeilen span { color: var(--ink-2); }
 
 .zusage { position: relative; padding: 76px 0; background: var(--lg); }
 .zusage__grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 32px 64px; align-items: end; }
@@ -1731,6 +1754,12 @@ svg.icon, .tile .icon, .card > .icon, .hero-points .icon, .contact-row .icon, .i
 .zusage .checklist { gap: 14px; margin-bottom: 28px; font-size: 1.12rem; }
 .zusage .checklist li { padding-left: 34px; color: var(--ink); }
 .zusage .checklist li::before { top: 0.28em; background-color: #fff; }
+.zusage p { margin-bottom: 24px; font-size: 1.12rem; color: var(--ink); }
+.zusage__aktionen { display: flex; flex-wrap: wrap; gap: 14px 26px; align-items: center; }
+.zusage .link-arrow { color: var(--ink); text-decoration-color: var(--ink); }
+.zusage .laufzettel--kurz { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 28px; margin: 14px 0 28px; border-top-width: 3px; padding-top: 8px; }
+.zusage .laufzettel li { border-bottom-color: color-mix(in srgb, var(--ink) 45%, transparent); }
+.zusage h3 { font-size: 1.15rem; }
 .btn--dunkel { background: var(--ink); color: #fff; }
 .btn--dunkel:hover { background: #2b3d33; }
 
@@ -1739,8 +1768,8 @@ svg.icon, .tile .icon, .card > .icon, .hero-points .icon, .contact-row .icon, .i
 .laufzettel li { position: relative; padding: 9px 0 9px 30px; border-bottom: 1px dashed var(--silver); font-size: 0.98rem; line-height: 1.45; color: var(--ink); }
 .laufzettel li::before { content: ""; position: absolute; left: 0; top: 0.78em; width: 18px; height: 18px; border: 1.5px solid var(--ink); background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18' fill='none' stroke='%231c2a22' stroke-width='2.4'%3E%3Cpath d='m3.5 9 4 4 7-8.5'/%3E%3C/svg%3E") center / 100% no-repeat; }
 
-.laufzettel--kurz { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 32px; margin: 0; padding: 14px 0 0; list-style: none; }
-.laufzettel--kurz + .actions { margin-top: 28px; }
+.laufzettel--kurz { list-style: none; }
+.laufzettel--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 
 .entwicklung { display: flex; align-items: center; gap: 11px; margin-top: 22px; font-weight: 600; color: var(--ink); }
 .entwicklung::before { content: ""; flex: none; width: 12px; height: 12px; border: 1.5px solid var(--ink); border-radius: 50%; background: var(--lg); }
@@ -1751,16 +1780,20 @@ svg.icon, .tile .icon, .card > .icon, .hero-points .icon, .contact-row .icon, .i
 
 
 @media (max-width: 1050px) {
-  .laufzettel { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .laufzettel, .laufzettel--3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ablauf--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ablauf--5 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .ablauf--4 li:nth-child(n), .ablauf--5 li:nth-child(n) { margin-top: 0; }
   .merkmale dl { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 @media (max-width: 720px) {
   .lz { grid-template-columns: minmax(0, 1fr) 32px; column-gap: 16px; padding: 18px 0; }
   .lz span { grid-column: 1; }
   .lz__pfeil { grid-column: 2; grid-row: 1 / 3; width: 32px; }
-  .ablauf { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .ablauf, .ablauf--4, .ablauf--5 { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .zeilen li { grid-template-columns: minmax(0, 1fr); padding: 18px 0; }
   .ablauf li { display: grid; grid-template-columns: 72px minmax(0, 1fr); margin-top: 0 !important; }
-  .ablauf__zahl { grid-row: 1 / 3; font-size: 4.8rem; }
+  .ablauf .ablauf__zahl { grid-row: 1 / 3; font-size: 4.8rem; }
   .ablauf h3 { margin: 8px 0 4px; }
   .ablauf p { grid-column: 2; }
   .zusage { padding: 56px 0; }
@@ -1768,8 +1801,8 @@ svg.icon, .tile .icon, .card > .icon, .hero-points .icon, .contact-row .icon, .i
   .merkmale dl { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 560px) {
-  .laufzettel { grid-template-columns: minmax(0, 1fr); gap: 26px; }
-  .laufzettel--kurz { gap: 0; }
+  .laufzettel, .laufzettel--3, .zusage .laufzettel--kurz { grid-template-columns: minmax(0, 1fr); gap: 26px; }
+  .zusage .laufzettel--kurz { gap: 0; }
 }
 
 /* Sprung „Rufen Sie an“ → Mobilnummer im Kontakt hervorheben ------------- */
@@ -1783,3 +1816,7 @@ svg.icon, .tile .icon, .card > .icon, .hero-points .icon, .contact-row .icon, .i
 @keyframes telefon-hinweis { from { box-shadow: 0 0 0 0 color-mix(in srgb, var(--lg) 70%, transparent); } to { box-shadow: 0 0 0 18px transparent; } }
 @media (prefers-reduced-motion: reduce) { #telefon:target { animation: none; } }
 @media (max-width: 900px) { #telefon:target { margin: 0 0 8px; } }
+
+/* Ausschnitte der App-Ansichten ragen über den Rand, ohne seitliches Scrollen auszulösen */
+main { overflow-x: clip; }
+@media (min-width: 1025px) { .nav-panel { background: #fff; } }

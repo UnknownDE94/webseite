@@ -105,6 +105,7 @@ ICONS = {
     "moon": (None, '<path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/>'),
     "waves": (None, '<path d="M2 9c2-2.5 4-2.5 6 0s4 2.5 6 0 4-2.5 6 0"/><path d="M2 15c2-2.5 4-2.5 6 0s4 2.5 6 0 4-2.5 6 0"/>'),
     "waves-off": (None, '<path d="M2 9c2-2.5 4-2.5 6 0s4 2.5 6 0 4-2.5 6 0"/><path d="M2 15c2-2.5 4-2.5 6 0s4 2.5 6 0 4-2.5 6 0"/><path d="m3 3 18 18"/>'),
+    "chev-down": (None, '<path d="m4 8.5 8 8 8-8"/>'),
 }
 
 out = ['<svg xmlns="http://www.w3.org/2000/svg">']
