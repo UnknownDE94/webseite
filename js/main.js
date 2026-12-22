@@ -633,7 +633,7 @@ document.addEventListener("DOMContentLoaded", function () {
   // liefert keine CORS-Antwort ("no-cors"): nur Netzwerkfehler sind erkennbar.
   // Ohne JavaScript greift das normale POST des Formulars.
   var form = document.getElementById("contact-form");
-  // Thema aus dem Link vorbelegen, z. B. kontakt.html?thema=smartparts-demo
+  // Thema aus dem Link vorbelegen, z. B. kontakt.html?thema=quick-check
   var themaKey = /[?&]thema=([a-z0-9-]+)/.exec(location.search);
   var themaOpt = themaKey && document.querySelector('#thema option[data-key="' + themaKey[1] + '"]');
   if (themaOpt) {
