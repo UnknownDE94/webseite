@@ -1761,10 +1761,8 @@ svg.icon, .tile .icon, .card > .icon, .hero-points .icon, .contact-row .icon, .i
 .btn--dunkel { background: var(--ink); color: #fff; }
 .btn--dunkel:hover { background: #2b3d33; }
 
-.laufzettel { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; padding-top: 28px; border-top: 4px solid var(--ink); }
-.laufzettel ul { list-style: none; margin: 8px 0 0; padding: 0; }
-.laufzettel li { position: relative; padding: 9px 0 9px 30px; border-bottom: 1px dashed var(--silver); font-size: 0.98rem; line-height: 1.45; color: var(--ink); }
-.laufzettel li::before { content: ""; position: absolute; left: 0; top: 0.78em; width: 18px; height: 18px; border: 1.5px solid var(--ink); background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18' fill='none' stroke='%231c2a22' stroke-width='2.4'%3E%3Cpath d='m3.5 9 4 4 7-8.5'/%3E%3C/svg%3E") center / 100% no-repeat; }
+.laufzettel { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; }
+.laufzettel .checklist { margin-top: 18px; }
 
 .laufzettel--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 
