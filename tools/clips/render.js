@@ -25,10 +25,11 @@ const FPS = 25, D = 3.6, FADE = 0.35;
 
 // Szenen je App: Vorlage + Schwerpunkt (Selektor in der Vorlage, optional Bruchteil [x, y, b, h])
 const CLIPS = {
+  // Echte Ansichten der App (1440×900) statt Vorlage: nav = Klickziel, focus = Schwerpunkt, je [x, y, b, h]
   smartparts: [
-    { m: "smartparts-dashboard-kennzahlen", f: ".shot", frac: [0, 0.04, 1, 0.3] },
-    { m: "smartparts-bestandsrisiko-ampel", f: ".shot", frac: [0, 0.18, 1, 0.42] },
-    { m: "smartparts-datenqualitaet", f: ".shot", frac: [0, 0.04, 1, 0.34] },
+    { m: "smartparts-engpass", nav: [0, 574, 240, 38], focus: [484, 370, 714, 98] },
+    { m: "smartparts-datenqualitaet", nav: [0, 612, 240, 38], focus: [250, 308, 700, 160] },
+    { m: "smartparts-beschaffungsrisiko", nav: [796, 158, 154, 44], focus: [250, 376, 1170, 330] },
   ],
   material: [
     { m: "material-fahrzeuge", f: ".veh" },
@@ -55,6 +56,7 @@ const CLIPS = {
 async function measure(browser, scenes) {
   const page = await browser.newPage({ viewport: { width: CSS_W, height: 575 } });
   for (const s of scenes) {
+    if (s.nav) { s.nav = s.nav.map((v) => v * W / 1440); s.focus = s.focus.map((v) => v * W / 1440); continue; }
     await page.goto("file://" + path.join(ROOT, "tools/mockups", s.m + ".html"));
     await page.waitForTimeout(150);
     const r = await page.evaluate((sc) => {
