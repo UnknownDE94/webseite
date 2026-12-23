@@ -27,22 +27,21 @@ src/partials/           head-common, header (Navigation mit Dropdowns), footer,
 css/style.css           Designsystem (Tokens, Bausteine, Responsive)
 js/main.js              Theme, Navigation, Einblendungen, Reiter, App-Showcase,
                         Motivwechsel, Kennzahlen, Rechenbeispiel, Kontaktformular
-js/wave.js              Partikelwelle (WebGL): Zustände, Raumformen, Partikel-Motive
+js/logo.js              Partikel-Logo (WebGL), scrollt fest mit der Seite
 assets/                 Logo, Linien-Icons (icons.svg, aus tools/visuals/icons.py), Schriften, App-Ansichten (apps/), App-Symbole (apps/icons/, aus tools/visuals/app-icons.py)
 tools/build/            Build-Skript (nur Node-Bordmittel)
 tools/og/               Vorlage + Skript für assets/og-image.jpg
-tools/visuals/          Wellen-Vorschau, Erzeugung von Icons, Karte und Motiven
+tools/visuals/          Erzeugung von Icons, Karte und Motiven
 tools/mockups/          App-Ansichten als Vollfenster mit Navigation (shell.js); SmartParts = echte Screens (screens/) in nachgestellter Hülle
 tools/clips/            App-Clips (MP4, Endlosschleife) aus den App-Ansichten → assets/clips/
 tools/remotion/          Remotion-Animationen (npm install, npm run render → assets/clips/teile-ablauf.mp4)
 ```
 
-## Partikelwelle
+## Partikel-Logo
 
-`data-wave` am Abschnitt wählt den Zustand der Welle: `hero`, `calm`, `flow`, `grid`, `surge`, `flat` (immer dieselbe Wellenfläche). Leere Platzhalter mit `data-shape="logo"` lassen die Punkte das WK-Logo formen
-(einziges verwendetes Motiv). Vorschau: `tools/visuals/wave-preview.html?state=calm&shape=logo`.
-Der Schalter im Header (barrierefreie Ansicht) blendet Welle, Motive und Animationen aus.
-Bei `prefers-reduced-motion` steht alles still; ohne WebGL bleibt der CSS-Hintergrund.
+`<div class="logo-slot logo-slot--logo" aria-hidden="true"></div>` (groß) oder `logo-slot--icon` (klein) zeigt das Logo aus Punkten.
+Die Zeichenfläche liegt im Platzhalter und scrollt mit der Seite. Ohne WebGL erscheint das Logo als Bild.
+Der Schalter im Header (barrierefreie Ansicht) blendet Partikel-Logo und Animationen aus.
 
 ## Deployment
 

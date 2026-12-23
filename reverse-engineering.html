@@ -25,9 +25,9 @@
   <link rel="preload" href="assets/fonts/archivo-wdth.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="assets/fonts/inter-wght.woff2" as="font" type="font/woff2" crossorigin />
   <script>(function(d){d.classList.add("js");d.setAttribute("data-theme","light");try{if(localStorage.getItem("a11y")==="on")d.setAttribute("data-a11y","on")}catch(e){}})(document.documentElement);</script>
-  <link rel="stylesheet" href="css/style.css?v=2026-74" />
+  <link rel="stylesheet" href="css/style.css?v=2026-75" />
   <script type="application/ld+json">
-  {"@context": "https://schema.org", "@type": "Service", "name": "Reverse Engineering für abgekündigte Software", "description": "Erhalt, Erweiterung und Modernisierung von Software, die nicht mehr weiterentwickelt wird.", "serviceType": "Reverse Engineering für abgekündigte Software", "provider": {"@type": "ProfessionalService", "name": "Werringloer Komponentenmanagement", "url": "https://werringloer.de/"}, "areaServed": ["Salzgitter", "Braunschweig", "Wolfsburg", "Wolfenbüttel", "Peine", "Goslar", "Hildesheim"], "audience": {"@type": "BusinessAudience", "name": "Industrieunternehmen"}, "url": "https://werringloer.de/reverse-engineering.html"}
+  {"@context": "https://schema.org", "@type": "Service", "name": "Reverse Engineering für abgekündigte Software", "description": "Erhalt, Erweiterung und Modernisierung von Software, die nicht mehr weiterentwickelt wird.", "serviceType": "Reverse Engineering für abgekündigte Software", "provider": {"@type": "ProfessionalService", "name": "Werringloer Komponentenmanagement", "url": "https://werringloer.de/"}, "areaServed": { "@type": "State", "name": "Niedersachsen" }, "audience": {"@type": "BusinessAudience", "name": "Industrieunternehmen"}, "url": "https://werringloer.de/reverse-engineering.html"}
   </script>
 </head>
 <body>
@@ -59,7 +59,7 @@
       </nav>
       <div class="nav-actions">
         <a class="btn btn--primary btn--sm" href="kontakt.html">Unverbindliche Anfrage</a>
-        <button class="icon-btn a11y-toggle" type="button" aria-pressed="false" aria-label="Barrierefreie Ansicht einschalten: Wellen, Partikel-Grafiken und Animationen ausblenden" title="Barrierefreie Ansicht"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#waves-off"/></svg></button>
+        <button class="icon-btn a11y-toggle" type="button" aria-pressed="false" aria-label="Barrierefreie Ansicht einschalten: Partikel-Logo und Animationen ausblenden" title="Barrierefreie Ansicht"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#a11y"/></svg></button>
         <button class="icon-btn nav-toggle" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="hauptmenue"><span></span></button>
       </div>
     </div>
@@ -68,7 +68,7 @@
   <main id="main">
 
     <!-- 1 · Kopf -->
-    <section class="page-hero" data-wave="hero">
+    <section class="page-hero">
       <div class="container">
         <div class="page-hero__grid">
           <div data-stagger>
@@ -85,7 +85,7 @@
     </section>
 
     <!-- 2 · Anzeichen -->
-    <section class="section" data-wave="flow">
+    <section class="section">
       <div class="container">
         <div class="split split--top">
           <div class="section-head mt-0" data-stagger>
@@ -104,7 +104,7 @@
     </section>
 
     <!-- 3 · Erhalten, erweitern, modernisieren -->
-    <section class="section section--alt" data-wave="flow">
+    <section class="section section--alt">
       <div class="container">
         <div class="section-head" data-stagger>
           <h2>Was wir bei abgekündigter Software tun.</h2>
@@ -119,7 +119,7 @@
     </section>
 
     <!-- 4 · Vergleich -->
-    <section class="section" data-wave="grid">
+    <section class="section">
       <div class="container">
         <div class="section-head" data-stagger>
           <h2>Drei Wege im Vergleich.</h2>
@@ -146,7 +146,7 @@
     </section>
 
     <!-- Zusage -->
-    <section class="zusage" id="zusagen" data-wave="flat">
+    <section class="zusage" id="zusagen">
       <div class="container zusage__grid" data-stagger>
         <h2>Abnahme erst, wenn alles&nbsp;läuft.</h2>
         <div>
@@ -161,30 +161,26 @@
     </section>
 
     <!-- 6 · Ablauf -->
-    <section class="section" data-wave="grid">
+    <section class="section">
       <div class="container">
         <div class="section-head" data-stagger>
           <h2>So läuft der Wechsel.</h2>
           <p class="lead">Die alte Software läuft weiter, bis die neue abgenommen ist. Nach jeder Phase entscheiden Sie.</p>
         </div>
-        <ol class="ablauf ablauf--4" data-stagger>
+        <ol class="schritte schritte--4" data-stagger>
           <li>
-            <span class="ablauf__zahl" aria-hidden="true">1</span>
             <h3>Einschätzen</h3>
             <p>Kostenlos: Was tut die Software, und welcher Weg ist sinnvoll?</p>
           </li>
           <li>
-            <span class="ablauf__zahl" aria-hidden="true">2</span>
             <h3>Aufnehmen</h3>
             <p>Funktionen, Regeln, Daten und Schnittstellen halten wir in einer Funktionsliste fest. Dazu kommt, was bisher fehlt.</p>
           </li>
           <li>
-            <span class="ablauf__zahl" aria-hidden="true">3</span>
             <h3>Neu bauen</h3>
             <p>Aktuelle Technik, vertraute Bedienung. Ihre Altdaten werden geprüft und übernommen.</p>
           </li>
           <li>
-            <span class="ablauf__zahl" aria-hidden="true">4</span>
             <h3>Abnehmen</h3>
             <p>Alt und neu laufen nebeneinander. Stimmen die Ergebnisse, übergeben wir Quellcode und Dokumentation.</p>
           </li>
@@ -193,7 +189,7 @@
     </section>
 
     <!-- 7 · Fragen -->
-    <section class="section section--alt" data-wave="calm">
+    <section class="section section--alt">
       <div class="container">
         <div class="split split--top">
           <div class="section-head mt-0" data-stagger>
@@ -230,7 +226,7 @@
     </section>
 
     <!-- 8 · Abschluss -->
-    <section class="section" data-wave="surge">
+    <section class="section">
       <div class="container">
         <div class="closing">
           <div class="closing__grid">
@@ -242,7 +238,7 @@
                 <a class="btn btn--secondary" href="tel:+491602776512">0160 277 65 12</a>
               </div>
             </div>
-            <div class="wave-slot wave-slot--icon" data-shape="logo" aria-hidden="true"></div>
+            <div class="logo-slot logo-slot--icon" aria-hidden="true"></div>
           </div>
         </div>
       </div>
@@ -257,7 +253,7 @@
             <img src="assets/logo-mark.webp" alt="" class="brand-mark" width="272" height="155" loading="lazy" />
             <span class="brand-text" aria-hidden="true"><span class="brand-name">Werringloer</span><span class="brand-sub">Komponenten</span></span>
           </a>
-          <p>Materialstamm, Ersatzteile, Power Apps, Software und 3D-Druck für Betriebe in Salzgitter und der Region Braunschweig.</p>
+          <p>Materialstamm, Ersatzteile, Power Apps, Software und 3D-Druck für Betriebe in Salzgitter und ganz Niedersachsen.</p>
           <address>
             Salzgitter<br />
             <a href="tel:+491602776512">+49 160 277 65 12</a><br />
@@ -301,7 +297,7 @@
   <a class="m-cta__tel" href="tel:+491602776512" aria-label="Anrufen: +49 160 277 65 12"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#phone"/></svg></a>
 </div>
 
-  <script src="js/main.js?v=2026-74"></script>
-  <script src="js/wave.js?v=2026-74" defer></script>
+  <script src="js/main.js?v=2026-75"></script>
+  <script src="js/logo.js?v=2026-75" defer></script>
 </body>
 </html>

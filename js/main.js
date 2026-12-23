@@ -9,7 +9,7 @@ document.addEventListener("DOMContentLoaded", function () {
   "use strict";
   var doc = document.documentElement;
   var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  // Barrierefreie Ansicht (Schalter im Header): keine Wellen, Motive und Animationen
+  // Barrierefreie Ansicht (Schalter im Header): kein Partikel-Logo, keine Animationen
   var a11yOn = function () {
     return doc.getAttribute("data-a11y") === "on";
   };
@@ -31,12 +31,8 @@ document.addEventListener("DOMContentLoaded", function () {
     if (a11yToggle) {
       a11yToggle.setAttribute("aria-pressed", on ? "true" : "false");
       a11yToggle.setAttribute("aria-label", on
-        ? "Barrierefreie Ansicht ausschalten: Wellen und Grafiken wieder anzeigen"
-        : "Barrierefreie Ansicht einschalten: Wellen, Partikel-Grafiken und Animationen ausblenden");
-      var icon = a11yToggle.querySelector("use");
-      if (icon) {
-        icon.setAttribute("href", "assets/icons.svg#" + (on ? "waves" : "waves-off"));
-      }
+        ? "Barrierefreie Ansicht ausschalten: Partikel-Logo und Animationen wieder anzeigen"
+        : "Barrierefreie Ansicht einschalten: Partikel-Logo und Animationen ausblenden");
     }
     if (on) {
       each("[data-anim]", function (el) {
@@ -666,10 +662,7 @@ document.addEventListener("DOMContentLoaded", function () {
       say("Ihre Anfrage wird gesendet …", "pending");
       fetch(form.action, { method: "POST", body: new FormData(form), mode: "no-cors" })
         .then(function () {
-          window.dispatchEvent(new CustomEvent("wave:burst"));
-          window.setTimeout(function () {
-            window.location.href = "danke.html";
-          }, reduceMotion ? 0 : 900);
+          window.location.href = "danke.html";
         })
         .catch(function () {
           button.disabled = false;

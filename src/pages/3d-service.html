@@ -6,13 +6,13 @@ group: leistungen
 ---
 <!-- head -->
 <script type="application/ld+json">
-  {"@context": "https://schema.org", "@type": "Service", "name": "3D-Scan und 3D-Druck", "description": "Scan von Bauteilen mit Bauteilbild, STL, STEP und technischer Zeichnung sowie 3D-Druck im eigenen Haus.", "serviceType": "3D-Scan und 3D-Druck", "provider": {"@type": "ProfessionalService", "name": "Werringloer Komponentenmanagement", "url": "https://werringloer.de/"}, "areaServed": ["Salzgitter", "Braunschweig", "Wolfsburg", "Wolfenbüttel", "Peine", "Goslar", "Hildesheim"], "audience": {"@type": "BusinessAudience", "name": "Industrieunternehmen"}, "url": "https://werringloer.de/3d-service.html"}
+  {"@context": "https://schema.org", "@type": "Service", "name": "3D-Scan und 3D-Druck", "description": "Scan von Bauteilen mit Bauteilbild, STL, STEP und technischer Zeichnung sowie 3D-Druck im eigenen Haus.", "serviceType": "3D-Scan und 3D-Druck", "provider": {"@type": "ProfessionalService", "name": "Werringloer Komponentenmanagement", "url": "https://werringloer.de/"}, "areaServed": { "@type": "State", "name": "Niedersachsen" }, "audience": {"@type": "BusinessAudience", "name": "Industrieunternehmen"}, "url": "https://werringloer.de/3d-service.html"}
   </script>
 <!-- /head -->
 <main id="main">
 
     <!-- 1 · Kopf -->
-    <section class="page-hero" data-wave="hero">
+    <section class="page-hero">
       <div class="container">
         <div class="page-hero__grid">
           <div data-stagger>
@@ -29,7 +29,7 @@ group: leistungen
     </section>
 
     <!-- 2 · Dokumentation -->
-    <section class="section" id="dokumentation" data-wave="flow">
+    <section class="section" id="dokumentation">
       <div class="container">
         <div class="section-head" data-stagger>
           <h2>Im Scan-Service enthalten: die komplette Dokumentation.</h2>
@@ -46,35 +46,30 @@ group: leistungen
     </section>
 
     <!-- 3 · Ablauf -->
-    <section class="section section--alt" data-wave="flow">
+    <section class="section section--alt">
       <div class="container">
         <div class="section-head" data-stagger>
           <h2>So läuft ein Auftrag.</h2>
           <p class="lead">Am Ende steht nicht automatisch ein Druckteil. Ob Druck, Zerspaner oder Lieferant: Sie entscheiden mit den Unterlagen.</p>
         </div>
-        <ol class="ablauf ablauf--5" data-stagger>
+        <ol class="schritte schritte--5" data-stagger>
           <li>
-            <span class="ablauf__zahl" aria-hidden="true">1</span>
             <h3>Übergeben</h3>
             <p>Teil vorbeibringen oder schicken. Dazu Einsatz, Belastung und kritische Maße.</p>
           </li>
           <li>
-            <span class="ablauf__zahl" aria-hidden="true">2</span>
             <h3>Scannen</h3>
             <p>Der 3D-Scanner erfasst die Geometrie.</p>
           </li>
           <li>
-            <span class="ablauf__zahl" aria-hidden="true">3</span>
             <h3>Modellieren</h3>
             <p>CAD-Modell aus den Scandaten. Verschlissene Stellen werden rekonstruiert.</p>
           </li>
           <li>
-            <span class="ablauf__zahl" aria-hidden="true">4</span>
             <h3>Dokumentieren</h3>
             <p>Bauteilbild, STL, STEP und technische Zeichnung.</p>
           </li>
           <li>
-            <span class="ablauf__zahl" aria-hidden="true">5</span>
             <h3>Drucken</h3>
             <p>Wenn sinnvoll: Prototyp oder Ersatzteil, nach technischer Prüfung.</p>
           </li>
@@ -86,7 +81,7 @@ group: leistungen
     </section>
 
     <!-- Zusage -->
-    <section class="zusage" data-wave="flat">
+    <section class="zusage">
       <div class="container zusage__grid" data-stagger>
         <h2>Scan, CAD und Druck im eigenen&nbsp;Haus.</h2>
         <div>
@@ -97,7 +92,7 @@ group: leistungen
     </section>
 
     <!-- 4 · 3D-Druck -->
-    <section class="section" id="3d-druck" data-wave="grid">
+    <section class="section" id="3d-druck">
       <div class="container">
         <div class="split split--top">
           <div class="section-head mt-0" data-stagger>
@@ -124,7 +119,7 @@ group: leistungen
     </section>
 
     <!-- 5 · Eignung -->
-    <section class="section section--alt" data-wave="calm">
+    <section class="section section--alt">
       <div class="container">
         <div class="section-head" data-stagger>
           <h2>Nicht jedes Bauteil eignet sich für den Druck.</h2>
@@ -156,7 +151,7 @@ group: leistungen
     </section>
 
     <!-- 6 · Fragen -->
-    <section class="section" data-wave="calm">
+    <section class="section">
       <div class="container">
         <div class="split split--top">
           <div class="section-head mt-0" data-stagger>
@@ -190,7 +185,7 @@ group: leistungen
     </section>
 
     <!-- 7 · Abschluss -->
-    <section class="section section--alt" data-wave="surge">
+    <section class="section section--alt">
       <div class="container">
         <div class="closing">
           <div class="closing__grid">
@@ -202,7 +197,7 @@ group: leistungen
                 <a class="btn btn--secondary" href="smartparts.html">Kritische Teile finden mit SmartParts</a>
               </div>
             </div>
-            <div class="wave-slot wave-slot--icon" data-shape="logo" aria-hidden="true"></div>
+            <div class="logo-slot logo-slot--icon" aria-hidden="true"></div>
           </div>
         </div>
       </div>

@@ -1,5 +1,5 @@
 /* Rendert das Vorschaubild für Social Media (assets/og-image.jpg, 1200 × 630)
-   aus og.html – mit der echten Partikelwelle der Website.
+   aus og.html.
    Aufruf (Playwright muss installiert sein):
      node tools/og/render.js            → schreibt assets/og-image.jpg */
 const { chromium } = require("playwright");

@@ -3,7 +3,7 @@ title: Werringloer Komponentenmanagement, Salzgitter
 description: Operativer Lösungs- und Umsetzungspartner aus Salzgitter: WK SmartParts, Reverse Engineering, 3D-Scan und 3D-Druck, Power Apps für Industriebetriebe.
 nav: start
 og_title: Werringloer Komponentenmanagement: Mehr Zeit für das Wesentliche
-og_description: Ersatzteildaten, Reverse Engineering für abgekündigte Software, 3D-Scan, 3D-Druck und Power Apps für Industrieunternehmen in Salzgitter und der Region Braunschweig.
+og_description: Ersatzteildaten, Reverse Engineering für abgekündigte Software, 3D-Scan, 3D-Druck und Power Apps für Industrieunternehmen in Salzgitter und ganz Niedersachsen.
 ---
 <!-- head -->
 <script type="application/ld+json">
@@ -16,7 +16,7 @@ og_description: Ersatzteildaten, Reverse Engineering für abgekündigte Software
     "email": "service@werringloer.de",
     "telephone": "+49 160 2776512",
     "address": { "@type": "PostalAddress", "addressLocality": "Salzgitter", "addressCountry": "DE" },
-    "areaServed": ["Salzgitter", "Braunschweig", "Wolfsburg", "Wolfenbüttel", "Peine", "Goslar", "Hildesheim"],
+    "areaServed": { "@type": "State", "name": "Niedersachsen" },
     "description": "Operativer Lösungs- und Umsetzungspartner für Industrieunternehmen: WK SmartParts, Reverse Engineering, 3D-Scan und 3D-Druck, Power Apps."
   }
   </script>
@@ -24,7 +24,7 @@ og_description: Ersatzteildaten, Reverse Engineering für abgekündigte Software
 <main id="main">
 
     <!-- 1 · Hero -->
-    <section class="hero" data-wave="hero">
+    <section class="hero">
       <div class="container">
         <div class="hero__grid">
           <div class="hero__copy" data-stagger>
@@ -37,14 +37,14 @@ og_description: Ersatzteildaten, Reverse Engineering für abgekündigte Software
             </div>
           </div>
           <div class="hero__visual">
-            <div class="wave-slot wave-slot--logo" data-shape="logo" aria-hidden="true"></div>
+            <div class="logo-slot logo-slot--logo" aria-hidden="true"></div>
           </div>
         </div>
       </div>
     </section>
 
     <!-- 2 · Leistungen -->
-    <section class="section" data-wave="calm">
+    <section class="section">
       <div class="container">
         <div class="section-head section-head--row">
           <div data-stagger>
@@ -63,56 +63,8 @@ og_description: Ersatzteildaten, Reverse Engineering für abgekündigte Software
       </div>
     </section>
 
-    <!-- 3 · Wie wir arbeiten -->
-    <section class="section" data-wave="flow">
-      <div class="container">
-        <div class="section-head" data-stagger>
-          <h2>So arbeiten wir.</h2>
-        </div>
-        <ol class="ablauf" data-stagger>
-          <li>
-            <span class="ablauf__zahl" aria-hidden="true">1</span>
-            <h3>Wir schauen es uns an.</h3>
-            <p>Bei Ihnen in Halle, Lager und Werkstatt. Mit den Leuten, die dort arbeiten.</p>
-          </li>
-          <li>
-            <span class="ablauf__zahl" aria-hidden="true">2</span>
-            <h3>Sie bekommen eine ehrliche Einschätzung.</h3>
-            <p>Was sich lohnt, was es kostet und was Sie besser lassen.</p>
-          </li>
-          <li>
-            <span class="ablauf__zahl" aria-hidden="true">3</span>
-            <h3>Sie entscheiden.</h3>
-            <p>Selbst umsetzen mit unserer Maßnahmenliste oder uns überlassen.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- 4 · Zusage Quick-Check -->
-    <section class="zusage" data-wave="flat">
-      <div class="container zusage__grid" data-stagger>
-        <h2>Nichts gefunden? Keine&nbsp;Rechnung.</h2>
-        <div>
-          <h3>Das prüfen wir im Quick-Check:</h3>
-          <ul class="checklist">
-            <li>Dubletten</li>
-            <li>Fehlende Pflichtfelder</li>
-            <li>Überbestände, Ladenhüter</li>
-            <li>Stillstandsrisiko</li>
-            <li>Abgekündigte Teile</li>
-            <li>Lagerplätze, Beschriftung</li>
-          </ul>
-          <div class="zusage__aktionen">
-            <a class="btn btn--dunkel" href="kontakt.html?thema=quick-check">Quick-Check anfragen</a>
-            <a class="link-arrow" href="quick-check.html">Alle Prüfpunkte und Bedingungen</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 5 · Prozessberatung im Vergleich -->
-    <section class="section" data-wave="calm">
+    <!-- 3 · Prozessberatung im Vergleich -->
+    <section class="section">
       <div class="container">
         <div class="section-head" data-stagger>
           <h2>Was uns von klassischer Prozessberatung unterscheidet.</h2>
@@ -143,8 +95,30 @@ og_description: Ersatzteildaten, Reverse Engineering für abgekündigte Software
       </div>
     </section>
 
-    <!-- 6 · SmartParts -->
-    <section class="section" data-wave="grid">
+    <!-- 4 · Zusage Quick-Check -->
+    <section class="zusage">
+      <div class="container zusage__grid" data-stagger>
+        <h2>Nichts gefunden? Keine&nbsp;Rechnung.</h2>
+        <div>
+          <h3>Das prüfen wir im Quick-Check:</h3>
+          <ul class="checklist checklist--2">
+            <li>Dubletten</li>
+            <li>Fehlende Pflichtfelder</li>
+            <li>Überbestände, Ladenhüter</li>
+            <li>Stillstandsrisiko</li>
+            <li>Abgekündigte Teile</li>
+            <li>Lagerplätze, Beschriftung</li>
+          </ul>
+          <div class="zusage__aktionen">
+            <a class="btn btn--dunkel" href="kontakt.html?thema=quick-check">Quick-Check anfragen</a>
+            <a class="link-arrow" href="quick-check.html">Alle Prüfpunkte und Bedingungen</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 · SmartParts -->
+    <section class="section">
       <div class="container">
         <div class="product-stage">
           <div data-stagger>
@@ -180,12 +154,12 @@ og_description: Ersatzteildaten, Reverse Engineering für abgekündigte Software
       </div>
     </section>
 
-    <!-- 7 · Region -->
-    <section class="section section--alt" data-wave="calm">
+    <!-- 6 · Region -->
+    <section class="section section--alt">
       <div class="container">
         <div class="region">
           <div data-stagger>
-            <h2>Aus der Instandhaltung, vor Ort in Salzgitter.</h2>
+            <h2>Aus der Instandhaltung, vor Ort in ganz Niedersachsen.</h2>
             <p class="lead" style="margin-top:18px">15 Jahre Praxis in Instandhaltung, Disposition und Materialwirtschaft.</p>
             <div class="actions"><a class="link-arrow" href="ueber-uns.html">Mehr über uns</a></div>
           </div>
@@ -195,14 +169,14 @@ og_description: Ersatzteildaten, Reverse Engineering für abgekündigte Software
         </div>
         <div class="info-cards" data-stagger>
           <div class="info-card"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#pin"/></svg><div><strong>Standort</strong><span>Salzgitter</span></div></div>
-          <div class="info-card"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#truck"/></svg><div><strong>Region Braunschweig</strong><span>Salzgitter, Braunschweig, Wolfsburg, Wolfenbüttel, Peine, Goslar, Hildesheim</span></div></div>
+          <div class="info-card"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#truck"/></svg><div><strong>Region Niedersachsen</strong><span>Braunschweig, Wolfsburg, Hannover, Hildesheim, Göttingen, Celle, Osnabrück, Oldenburg</span></div></div>
           <div class="info-card"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#phone"/></svg><div><strong>Direkter Draht</strong><span>Ein fester Ansprechpartner für Ihr Projekt</span></div></div>
         </div>
       </div>
     </section>
 
-    <!-- 8 · Abschluss -->
-    <section class="section" data-wave="surge">
+    <!-- 7 · Abschluss -->
+    <section class="section">
       <div class="container">
         <div class="closing">
           <div class="closing__grid">
@@ -218,7 +192,7 @@ og_description: Ersatzteildaten, Reverse Engineering für abgekündigte Software
                 <a class="btn btn--secondary" href="tel:+491602776512">0160 277 65 12</a>
               </div>
             </div>
-            <div class="wave-slot wave-slot--icon" data-shape="logo" aria-hidden="true"></div>
+            <div class="logo-slot logo-slot--icon" aria-hidden="true"></div>
           </div>
         </div>
       </div>

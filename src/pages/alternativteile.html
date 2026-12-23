@@ -6,13 +6,13 @@ group: leistungen
 ---
 <!-- head -->
 <script type="application/ld+json">
-  {"@context": "https://schema.org", "@type": "Service", "name": "Alternativteile und Lieferanten", "description": "Suche nach Alternativteilen und weiteren Bezugsquellen mit technischem Vergleich, Preis und Lieferzeit.", "serviceType": "Alternativteile und Lieferanten", "provider": {"@type": "ProfessionalService", "name": "Werringloer Komponentenmanagement", "url": "https://werringloer.de/"}, "areaServed": ["Salzgitter", "Braunschweig", "Wolfsburg", "Wolfenbüttel", "Peine", "Goslar", "Hildesheim"], "audience": {"@type": "BusinessAudience", "name": "Industrieunternehmen"}, "url": "https://werringloer.de/alternativteile.html"}
+  {"@context": "https://schema.org", "@type": "Service", "name": "Alternativteile und Lieferanten", "description": "Suche nach Alternativteilen und weiteren Bezugsquellen mit technischem Vergleich, Preis und Lieferzeit.", "serviceType": "Alternativteile und Lieferanten", "provider": {"@type": "ProfessionalService", "name": "Werringloer Komponentenmanagement", "url": "https://werringloer.de/"}, "areaServed": { "@type": "State", "name": "Niedersachsen" }, "audience": {"@type": "BusinessAudience", "name": "Industrieunternehmen"}, "url": "https://werringloer.de/alternativteile.html"}
   </script>
 <!-- /head -->
 <main id="main">
 
     <!-- Kopf -->
-    <section class="page-hero" data-wave="hero">
+    <section class="page-hero">
       <div class="container">
         <div class="page-hero__grid">
           <div data-stagger>
@@ -29,7 +29,7 @@ group: leistungen
     </section>
 
     <!-- Anlässe -->
-    <section class="section" data-wave="calm">
+    <section class="section">
       <div class="container">
         <div class="section-head" data-stagger>
           <h2>Wann sich die Suche lohnt.</h2>
@@ -44,7 +44,7 @@ group: leistungen
     </section>
 
     <!-- Vergleich -->
-    <section class="section section--alt" id="vergleich" data-wave="calm">
+    <section class="section section--alt" id="vergleich">
       <div class="container">
         <div class="section-head" data-stagger>
           <h2>Was wir vergleichen.</h2>
@@ -83,7 +83,7 @@ group: leistungen
     </section>
 
     <!-- Zusage -->
-    <section class="zusage" data-wave="flat">
+    <section class="zusage">
       <div class="container zusage__grid" data-stagger>
         <h2>Kein Ersatz am&nbsp;Markt?</h2>
         <div>
@@ -94,24 +94,21 @@ group: leistungen
     </section>
 
     <!-- Ablauf -->
-    <section class="section" data-wave="flow">
+    <section class="section">
       <div class="container">
         <div class="section-head" data-stagger>
           <h2>So gehen wir vor.</h2>
         </div>
-        <ol class="ablauf" data-stagger>
+        <ol class="schritte" data-stagger>
           <li>
-            <span class="ablauf__zahl" aria-hidden="true">1</span>
             <h3>Teil beschreiben</h3>
             <p>Foto, Typenschild oder Teilenummer genügen für den Anfang. Dazu der Einsatzort.</p>
           </li>
           <li>
-            <span class="ablauf__zahl" aria-hidden="true">2</span>
             <h3>Suchen und vergleichen</h3>
             <p>Wir prüfen Alternativen und fragen Preise und Lieferzeiten an.</p>
           </li>
           <li>
-            <span class="ablauf__zahl" aria-hidden="true">3</span>
             <h3>Entscheiden</h3>
             <p>Sie erhalten eine Übersicht. Ob ein Teil eingesetzt wird, entscheidet Ihre Technik.</p>
           </li>
@@ -120,7 +117,7 @@ group: leistungen
     </section>
 
     <!-- Fragen -->
-    <section class="section section--alt" data-wave="calm">
+    <section class="section section--alt">
       <div class="container">
         <div class="split split--top">
           <div class="section-head mt-0" data-stagger>
@@ -145,7 +142,7 @@ group: leistungen
     </section>
 
     <!-- Abschluss -->
-    <section class="section" data-wave="surge">
+    <section class="section">
       <div class="container">
         <div class="closing">
           <div class="closing__grid">
@@ -157,7 +154,7 @@ group: leistungen
                 <a class="btn btn--secondary" href="tel:+491602776512">0160 277 65 12</a>
               </div>
             </div>
-            <div class="wave-slot wave-slot--icon" data-shape="logo" aria-hidden="true"></div>
+            <div class="logo-slot logo-slot--icon" aria-hidden="true"></div>
           </div>
         </div>
       </div>

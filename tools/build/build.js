@@ -29,7 +29,7 @@ const ROOT = path.resolve(__dirname, "../..");
 const SRC = path.join(ROOT, "src");
 const BASE = "https://werringloer.de/";
 // Cache-Version für CSS/JS: bei Änderungen erhöhen
-const VERSION = "2026-74";
+const VERSION = "2026-75";
 
 const read = (p) => fs.readFileSync(path.join(SRC, p), "utf8");
 const partials = {
@@ -93,7 +93,7 @@ function build(name) {
     partials.footer.trim() +
     "\n\n" +
     '  <script src="js/main.js?v=' + VERSION + '"></script>\n' +
-    '  <script src="js/wave.js?v=' + VERSION + '" defer></script>\n' +
+    '  <script src="js/logo.js?v=' + VERSION + '" defer></script>\n' +
     "</body>\n</html>\n";
   fs.writeFileSync(path.join(ROOT, out), html);
   return out;
