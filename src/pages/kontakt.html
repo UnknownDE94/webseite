@@ -7,36 +7,21 @@ og_description: Schildern Sie Ihr Anliegen. Wir melden uns mit einem Vorschlag u
 ---
 <main id="main">
 
-    <!-- Kopf -->
-    <section class="page-hero">
+    <!-- Kopf mit Formular -->
+    <section class="page-hero kontakt" id="anfrage">
       <div class="container">
-        <div class="page-hero__grid">
-          <div data-stagger>
+        <div class="kontakt__grid">
+          <div class="kontakt__kopf" data-stagger>
             <nav class="breadcrumb" aria-label="Brotkrumen"><a href="index.html">Start</a> / <span aria-current="page">Kontakt</span></nav>
             <h1>Lassen Sie uns zuerst über Ihr Problem sprechen.</h1>
-            <p class="lead">Sie müssen noch nicht wissen, welche Leistung Sie brauchen. Beschreiben Sie die Ausgangslage, wir melden uns mit einem Vorschlag.</p>
+    <ul class="contact-row">
+          <li id="telefon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#phone"/></svg><div><small>Telefon</small><a href="tel:+491602776512">+49 160 277 65 12</a></div></li>
+          <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#mail"/></svg><div><small>E-Mail</small><a href="mailto:service@werringloer.de">service@werringloer.de</a></div></li>
+          <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#pin"/></svg><div><small>Standort</small><span>Salzgitter</span></div></li>
+        </ul>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Formular (Vorlage 10) -->
-    <section class="section" id="anfrage">
-      <div class="container">
-        <div class="cta-split">
-          <div data-stagger>
-            <h2>So geht es weiter.</h2>
-            <p class="lead" style="margin-top:18px">Jede Anfrage wird persönlich gelesen.</p>
-            <ol class="nextsteps">
-              <li><div><h3>Wir lesen Ihre Anfrage</h3><p>Thema einordnen, Unterlagen sichten.</p></div><span>Persönlich</span></li>
-              <li><div><h3>Kurzes Erstgespräch</h3><p>Rückfragen per Telefon oder E-Mail.</p></div><span>Kostenlos</span></li>
-              <li><div><h3>Vorschlag</h3><p>Welche Leistung passt und was sie umfasst.</p></div><span>Unverbindlich</span></li>
-              <li><div><h3>Angebot mit klarem Umfang</h3><p>Umfang und Ablauf vor dem Start.</p></div><span>Transparent</span></li>
-            </ol>
-          </div>
-
           <div class="form-card">
-            <h3>Ihre Anfrage</h3>
+            <h2 class="h3">Ihre Anfrage</h2>
             <form id="contact-form" class="form" action="https://www.formpost.eu/f/0d8dcc2f" method="POST" novalidate>
               <div class="form-trap" aria-hidden="true">
                 <label for="website">Bitte leer lassen</label>
@@ -116,13 +101,15 @@ og_description: Schildern Sie Ihr Anliegen. Wir melden uns mit einem Vorschlag u
               <p class="form-hint">Ihre Angaben werden über den Formulardienst FormPost an service@werringloer.de weitergeleitet und nur zur Bearbeitung Ihrer Anfrage verwendet. Details in der <a href="datenschutz.html#kontakt">Datenschutzerklärung</a>.</p>
             </form>
           </div>
+          <div class="kontakt__ablauf" data-stagger>
+            <ol class="nextsteps">
+              <li><div><h3>Wir lesen Ihre Anfrage</h3><p>Thema einordnen, Unterlagen sichten.</p></div><span>Persönlich</span></li>
+              <li><div><h3>Kurzes Erstgespräch</h3><p>Rückfragen per Telefon oder E-Mail.</p></div><span>Kostenlos</span></li>
+              <li><div><h3>Vorschlag</h3><p>Welche Leistung passt und was sie umfasst.</p></div><span>Unverbindlich</span></li>
+              <li><div><h3>Angebot mit klarem Umfang</h3><p>Umfang und Ablauf vor dem Start.</p></div><span>Transparent</span></li>
+            </ol>
+          </div>
         </div>
-
-        <ul class="contact-row">
-          <li id="telefon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#phone"/></svg><div><small>Telefon</small><a href="tel:+491602776512">+49 160 277 65 12</a></div></li>
-          <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#mail"/></svg><div><small>E-Mail</small><a href="mailto:service@werringloer.de">service@werringloer.de</a></div></li>
-          <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#pin"/></svg><div><small>Standort</small><span>Salzgitter</span></div></li>
-        </ul>
       </div>
     </section>
 

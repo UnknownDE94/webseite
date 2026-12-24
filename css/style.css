@@ -1790,3 +1790,63 @@ svg.icon, .tile .icon, .card > .icon, .hero-points .icon, .contact-row .icon, .i
 /* Ausschnitte der App-Ansichten ragen über den Rand, ohne seitliches Scrollen auszulösen */
 main { overflow-x: clip; }
 @media (min-width: 1025px) { .nav-panel { background: #fff; } }
+
+/* Kontakt: Formular direkt neben der Überschrift ------------------------- */
+.kontakt { padding: 40px 0 56px; }
+.kontakt__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.02fr); grid-template-areas: "kopf form" "ablauf form"; grid-template-rows: auto 1fr; gap: 32px 56px; align-items: start; }
+.kontakt__kopf { grid-area: kopf; }
+.kontakt__ablauf { grid-area: ablauf; }
+.kontakt .form-card { grid-area: form; }
+.kontakt .form-card h2 { margin-bottom: 18px; font-size: 1.5rem; }
+.kontakt h1 { font-size: clamp(2rem, 3.4vw, 3rem); }
+.kontakt .contact-row { margin-top: 28px; padding-top: 0; border-top: 0; gap: 14px 24px; grid-template-columns: repeat(2, minmax(0, auto)); justify-content: start; }
+.kontakt .nextsteps { margin-top: 0; }
+@media (max-width: 1024px) {
+  .kontakt__grid { grid-template-columns: minmax(0, 1fr); grid-template-areas: "kopf" "form" "ablauf"; }
+}
+@media (max-width: 560px) { .kontakt .contact-row { grid-template-columns: minmax(0, 1fr); } }
+
+/* Power App oder eigene Software: Balken schlagen zu einer Seite aus ------ */
+.regler__kopf { display: flex; justify-content: space-between; gap: 20px; padding-bottom: 10px; }
+.regler__kopf h3 { font-size: clamp(1.2rem, 2vw, 1.45rem); }
+.regler__zeile { display: grid; gap: 8px; padding: 14px 0; }
+.regler__zeile strong { text-align: center; font-weight: 600; color: var(--ink); }
+.regler__zeile a { color: var(--ink); text-decoration-color: var(--lg); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.regler__bahn { position: relative; height: 18px; border-radius: 9px; background: #eef3ef; }
+.regler__bahn::before { content: ""; position: absolute; z-index: 1; left: calc(50% - 1px); top: -5px; bottom: -5px; width: 2px; background: var(--ink); }
+.regler__bahn i { position: absolute; top: 0; bottom: 0; }
+.regler__bahn .l { right: 50%; border-radius: 9px 0 0 9px; background: var(--lg); }
+.regler__bahn .r { left: 50%; border-radius: 0 9px 9px 0; background: var(--ink); }
+
+/* Pfeilkette (Alte Software erneuern) ------------------------------------- */
+.kette { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.kette li { padding-right: 18px; }
+.kette__feld { display: flex; align-items: center; gap: 14px; height: 84px; margin-right: -34px; padding: 0 20px 0 44px; clip-path: polygon(0 0, calc(100% - 28px) 0, 100% 50%, calc(100% - 28px) 100%, 0 100%, 28px 50%); background: var(--lg); }
+.kette li:nth-child(1) .kette__feld { padding-left: 24px; border-radius: 16px 0 0 16px; clip-path: polygon(0 0, calc(100% - 28px) 0, 100% 50%, calc(100% - 28px) 100%, 0 100%); background: #e4f2e8; }
+.kette li:nth-child(2) .kette__feld { background: #c6e4cf; }
+.kette li:nth-child(3) .kette__feld { background: #a9d8b8; }
+.kette li:last-child .kette__feld { margin-right: -18px; }
+.kette__feld .icon.icon { flex: none; width: 28px; height: 28px; color: var(--ink) !important; }
+.kette p { margin: 16px 12px 0 24px; color: var(--ink-2); }
+
+/* Bauteil in fünf Zuständen (3D-Auftrag) ---------------------------------- */
+.wandel { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 26px; }
+.wandel__bild { display: block; width: 100%; height: auto; margin-bottom: 14px; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.wandel h3 { margin-bottom: 6px; }
+.wandel p { color: var(--ink-2); }
+
+/* Leistungsseite: Stärken von SmartParts ---------------------------------- */
+.staerken { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 32px; margin: 0; }
+.staerken dt { font-family: var(--font-display); font-size: 1.2rem; font-weight: 600; color: var(--ink); }
+.staerken dd { margin: 6px 0 0; color: var(--ink-2); }
+
+@media (max-width: 960px) {
+  .kette { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  .kette li { padding-right: 0; }
+  .kette li .kette__feld, .kette li:nth-child(1) .kette__feld, .kette li:last-child .kette__feld { height: auto; margin: 0; padding: 16px 20px 28px; border-radius: 16px 16px 0 0; clip-path: polygon(0 0, 100% 0, 100% calc(100% - 14px), 50% 100%, 0 calc(100% - 14px)); }
+  .kette p { margin: 8px 20px 0; }
+  .wandel { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+  .wandel li { display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 20px; align-items: center; }
+  .wandel__bild { margin: 0; }
+}
+@media (max-width: 560px) { .staerken { grid-template-columns: minmax(0, 1fr); gap: 20px; } }
