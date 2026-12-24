@@ -1850,3 +1850,213 @@ main { overflow-x: clip; }
   .wandel__bild { margin: 0; }
 }
 @media (max-width: 560px) { .staerken { grid-template-columns: minmax(0, 1fr); gap: 20px; } }
+
+/* Handy: kompakt ----------------------------------------------------------
+   Weniger Abstand, kürzere Texte (.nur-gross entfällt), Listen eingeklappt
+   (siehe „Handy: Zeilen und Zusatzlisten einklappen“ in main.js). */
+.klapp__zeile { padding: 0; border: 0; background: none; font: inherit; letter-spacing: inherit; text-align: left; color: inherit; }
+@media (max-width: 720px) {
+  :root { --section: 32px; }
+  .nur-gross { display: none !important; }
+  body { line-height: 1.5; }
+  h1, .kontakt h1 { font-size: clamp(1.75rem, 7.6vw, 2.2rem); line-height: 1.06; }
+  h2 { font-size: clamp(1.4rem, 6.1vw, 1.7rem); }
+  h3 { font-size: 1.06rem; }
+  .lead, .page-hero .lead { font-size: 1rem; }
+  .mt-lg, .zeilen.mt-lg { margin-top: 18px !important; }
+  .lead[style] { margin-top: 10px !important; }
+
+  /* Seitenkopf */
+  .hero { padding: 26px 0 22px; }
+  .page-hero { padding: 14px 0 18px; }
+  .page-hero h1 { margin-bottom: 12px; font-size: clamp(1.75rem, 7.6vw, 2.2rem); }
+  .page-hero + .section:not(.section--alt) { padding-top: 14px; }
+  .page-hero .actions .btn--secondary { display: none; }
+  .breadcrumb { margin-bottom: 8px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+  .breadcrumb a { padding: 6px 0; }
+  .actions { gap: 10px; margin-top: 18px; }
+  .entwicklung { margin-top: 14px; }
+  .promise { margin-top: 14px !important; }
+
+  /* Abschnitte */
+  .section-head { margin-bottom: 18px; }
+  .section-head h2 + .lead, .section-head h2 + p { margin-top: 8px; }
+  main > .section:last-child { padding-bottom: 36px; }
+  .split, .split--text-wide, .split--visual-wide, .product-stage, .region, .page-hero__grid, .hero__grid, .closing__grid, .tab-panel { gap: 16px; }
+  .checklist { gap: 7px; }
+  .checklist li { padding-left: 28px; }
+  .dotlist { gap: 7px; }
+  .note { margin-top: 12px; }
+
+  /* Leistungszeilen: ein Tipp, eine Zeile */
+  .lz { padding: 13px 0; }
+  .lz strong { font-size: 1.08rem; }
+  .lz > span:not(.lz__bleibt) { display: none; }
+  .lz__bleibt { font-size: 0.9rem; }
+  .lz__pfeil { width: 26px; }
+
+  /* Zeilen und Zusatzlisten einklappen */
+  .zeilen li { gap: 0; padding: 0; }
+  .zeilen strong { font-size: 1.06rem; }
+  .klapp__zeile, .klapp__mehr { position: relative; display: block; width: 100%; min-height: 48px; padding: 12px 34px 12px 0; cursor: pointer; }
+  .klapp__zeile::after, .klapp__mehr::after { content: "+"; position: absolute; right: 4px; top: 50%; color: var(--ink); font: 400 1.4rem/1 var(--font-body); transform: translateY(-50%); transition: transform 0.2s var(--ease); }
+  .klapp__zeile[aria-expanded="true"]::after, .klapp__mehr[aria-expanded="true"]::after { transform: translateY(-50%) rotate(45deg); }
+  .js .zeilen li:not(.ist-offen) > span, .js [data-klapp]:not(.ist-offen) { display: none; }
+  .zeilen li.ist-offen > span { padding-bottom: 14px; }
+  .klapp__mehr { min-height: 44px; border: 0; border-top: 1px solid var(--line); background: none; font-weight: 600; text-align: left; color: var(--ink); }
+  .split:has(> .klapp__mehr) { gap: 12px; }
+
+  /* Vergleich Prozessberatung nebeneinander */
+  .vgl { grid-template-columns: minmax(0, 0.86fr) minmax(0, 1.14fr); gap: 10px; margin-top: 14px; }
+  .vgl__card, .vgl__card--wir { padding: 18px 12px 8px; border-radius: 16px; }
+  .vgl__card h3, .vgl__card--wir h3 { min-height: 2.3em; font-size: 0.98rem; }
+  .vgl__card li, .vgl__card--wir li { padding-block: 9px; font-size: 0.88rem; line-height: 1.35; overflow-wrap: anywhere; hyphens: auto; }
+  .vgl__card--wir li { padding-left: 26px; }
+  .vgl__card--wir li::before { width: 18px; height: 18px; font-size: 0.62rem; }
+  .vgl__tag { top: -12px; left: 12px; padding: 3px 11px; font-size: 0.72rem; }
+
+  /* Grüner Balken */
+  .zusage { padding: 26px 0; }
+  .zusage__grid { gap: 14px; }
+  .zusage h2 { font-size: clamp(1.7rem, 7.6vw, 2.2rem); line-height: 1.04; }
+  .zusage h3 { margin-bottom: 10px; font-size: 1.02rem; }
+  .zusage p { margin-bottom: 14px; font-size: 1rem; }
+  .zusage .checklist { gap: 9px; margin-bottom: 16px; font-size: 1rem; }
+  .zusage .checklist--2 { grid-template-columns: repeat(2, minmax(0, auto)); grid-template-rows: repeat(3, auto); grid-auto-flow: column; gap: 8px 18px; margin-bottom: 16px; font-size: 0.96rem; }
+  .zusage .checklist--2 li { padding-left: 27px; }
+
+  /* App-Ansichten: Ausschnitt ohne Seitenleiste, dadurch lesbarer */
+  .showcase-app { padding: 0; }
+  .showcase-app .window-bar { padding-block: 8px; }
+  .showcase-app .note { margin-top: 2px; }
+  .merkmale { margin-top: 22px; }
+  .merkmale dl { gap: 12px 18px; margin-top: 10px; }
+  .merkmale dt { font-size: 1rem; }
+  .merkmale dd { margin-top: 1px; font-size: 0.88rem; line-height: 1.4; }
+  .merkmale dl > :last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .tabs-bar { flex-wrap: nowrap; width: auto; margin: 0 calc(-1 * var(--gutter)) 14px; padding: 0 var(--gutter) 4px; border: 0; border-radius: 0; overflow-x: auto; scrollbar-width: none; }
+  .tabs-bar::-webkit-scrollbar { display: none; }
+  .tabs-bar [role="tab"] { flex: none; min-height: 44px; padding: 9px 14px; border: 1px solid var(--line); }
+  .tab-panel .checklist { margin-top: 10px; }
+
+  /* Kennzahlen als Viererblock */
+  .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .kpi { padding: 14px 12px 12px 14px; }
+  .kpi__value { font-size: 1.4rem; }
+  .kpi__label { font-size: 0.84rem; line-height: 1.35; }
+  .kpi__trend { font-size: 0.76rem; }
+
+  /* Handybild neben den Stichpunkten */
+  .split:has(> .phone-wrap) { grid-template-columns: minmax(0, 1fr) 136px; gap: 14px; align-items: start; }
+  .phone-wrap { padding: 0; }
+  .phone { width: 136px; padding: 5px; border-radius: 22px; }
+  .phone img { border-radius: 17px; }
+  .phone::before { top: 9px; width: 38px; height: 10px; }
+  .phone-wrap figcaption { margin-top: 8px; font-size: 0.72rem; line-height: 1.35; }
+  .feature-strip { grid-template-columns: minmax(0, 1fr); gap: 0; margin-top: 12px; }
+  .feature-strip li { gap: 9px; padding: 5px 0; border: 0; border-radius: 0; }
+
+  /* Karte neben dem Text */
+  .region { grid-template-columns: minmax(0, 1fr) 128px; gap: 12px; align-items: center; }
+  .region__map { width: 128px; }
+  .region__map .map-badge, .region__map .map-label, .region__map .map-sub, .region__map .map-tick { display: none; }
+  .info-cards { grid-template-columns: minmax(0, 1fr); gap: 0; margin-top: 16px; }
+  .info-card.info-card { gap: 12px; padding: 10px 14px; align-items: center; }
+  .info-card.info-card .icon { flex: none; width: 22px; height: 22px; }
+  .info-cards .info-card:first-child { display: none; }
+
+  /* Abläufe */
+  .schritte, .schritte--4, .schritte--5 { gap: 12px; }
+  .schritte h3 { margin-bottom: 1px; }
+  .laufzettel { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 14px; }
+  .laufzettel--3 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 14px; }
+  .laufzettel .checklist { gap: 5px; margin-top: 8px; font-size: 0.93rem; }
+  .laufzettel .checklist li { padding-left: 26px; hyphens: auto; }
+  .regler__zeile { gap: 4px; padding: 6px 0; }
+  .regler__zeile strong { font-size: 0.95rem; }
+  .regler__bahn { height: 11px; }
+  .regler__bahn::before { top: -3px; bottom: -3px; }
+  .regler__kopf { padding-bottom: 4px; }
+  .regler__kopf h3 { font-size: 1.1rem; }
+  .kette { gap: 10px; }
+  .kette li .kette__feld.kette__feld.kette__feld { gap: 11px; padding: 8px 14px 18px; border-radius: 12px 12px 0 0; clip-path: polygon(0 0, 100% 0, 100% calc(100% - 9px), 50% 100%, 0 calc(100% - 9px)); }
+  .kette__feld .icon.icon { width: 21px; height: 21px; }
+  .kette p { margin: 3px 14px 0; font-size: 0.96rem; }
+  .wandel { gap: 6px; }
+  .wandel li { grid-template-columns: 84px minmax(0, 1fr); gap: 14px; }
+  .wandel h3 { margin-bottom: 0; }
+  .wandel p { font-size: 0.96rem; }
+
+  /* Tabelle bleibt zweispaltig, Eignung kompakt */
+  .table.table--stack tr { display: grid; grid-template-columns: 74px minmax(0, 1fr); gap: 10px; padding: 9px 14px; }
+  .table.table--stack td, .table.table--stack td:first-child { display: block; padding: 0; font-size: 0.93rem; }
+  .table.table--stack td::before { content: none; }
+  .spectrum { padding: 16px 14px 14px; }
+  .spectrum__cols > div { margin-top: 10px; padding: 4px 0 4px 14px; }
+  .spectrum p { margin-top: 3px; }
+  .spectrum__tags { gap: 5px; margin-top: 7px; }
+  .spectrum__tags li { padding: 2px 9px; font-size: 0.78rem; }
+
+  /* Fragen und Abschluss */
+  .faq summary { padding: 13px 0; line-height: 1.35; }
+  .faq details > div { padding-bottom: 14px; }
+  .closing { padding: 22px 18px; border-radius: 18px; }
+  .closing .lead { margin-top: 8px; }
+  .closing .actions { margin-top: 14px; }
+
+  /* Kontakt */
+  .kontakt { padding: 14px 0 28px; }
+  .kontakt__grid { gap: 18px; }
+  .kontakt .contact-row { grid-template-columns: repeat(2, minmax(0, auto)); gap: 8px 18px; margin-top: 12px; font-size: 0.92rem; }
+  .kontakt .contact-row li { gap: 8px; }
+  .kontakt .contact-row li:last-child, .kontakt .contact-row small { display: none; }
+  .kontakt .contact-row .icon { width: 20px; height: 20px; }
+  .kontakt .form-card { padding: 16px; }
+  .kontakt .form-card h2 { margin-bottom: 10px; font-size: 1.25rem; }
+  .form { gap: 12px; }
+  .form-row { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; align-items: end; }
+  .form-row:has(#email) { grid-template-columns: minmax(0, 1fr); }
+  .field { gap: 4px; }
+  .field label { font-size: 0.82rem; }
+  .field textarea { min-height: 96px; }
+  .nextsteps li, .kontakt .nextsteps li { grid-template-columns: minmax(0, 1fr) auto; padding: 9px 0; align-items: center; }
+  .nextsteps li > span { grid-column: 2; }
+  .nextsteps p { display: none; }
+
+  /* Fuß: Leistungen stehen im Menü */
+  .footer-grid { grid-template-columns: auto auto; justify-content: start; gap: 6px 28px; padding-top: 18px; }
+  .footer-brand p, .footer-grid > div:nth-child(2), .site-footer .footer-grid h2 { display: none; }
+  .footer-brand address { display: flex; flex-wrap: wrap; gap: 0 16px; margin-top: 6px; line-height: 1.5; align-items: center; font-size: 0.92rem; }
+  .footer-brand address br { display: none; }
+  .footer-grid ul { display: flex; gap: 18px; }
+  .footer-claim { margin-top: 10px; padding-top: 12px; gap: 2px; font-size: 0.76rem; }
+
+  /* Feinschliff */
+  .hero__copy .lead { line-height: 1.5; }
+  .phone-wrap { margin: 0; }
+  .split > .section-head { margin-bottom: 0; }
+  .site-footer { padding: 6px 0 16px; }
+  .footer-grid { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+  .footer-brand { flex: 1 1 100%; }
+  .site-footer ul { flex-wrap: wrap; gap: 0 18px; }
+  .site-footer ul a { white-space: nowrap; }
+  .vgl { grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); gap: 8px; }
+  .vgl__card, .vgl__card--wir { padding-inline: 10px; }
+  .vgl__card h3, .vgl__card--wir h3 { font-size: 0.92rem; }
+  .vgl__card li, .vgl__card--wir li { font-size: 0.86rem; letter-spacing: -0.01em; hyphens: manual; }
+  .vgl__card--wir li { padding-left: 23px; }
+  .vgl__card--wir li::before { width: 16px; height: 16px; }
+  .showcase-app__screen { aspect-ratio: 4 / 3; }
+  .showcase-app__screen[style] { aspect-ratio: 16 / 10 !important; }
+  .showcase-app__screen img { width: 100%; height: 100%; object-fit: cover; object-position: right top; }
+  .tab-panel .window > img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: right top; }
+  .kontakt .contact-row { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 0.86rem; }
+  .field input, .field select { min-width: 0; width: 100%; padding-inline: 10px; }
+  .field { min-width: 0; }
+  #wunschtermin { -webkit-appearance: none; appearance: none; }
+  .form-row label { white-space: nowrap; }
+  .form-row label[for="wunschtermin"] { overflow: hidden; text-overflow: ellipsis; }
+}
+
+/* Symbol im gewählten Reiter sichtbar (vorher Grün auf Grün) */
+.tabs-bar [role="tab"][aria-selected="true"] .icon.icon { color: var(--ink) !important; }
