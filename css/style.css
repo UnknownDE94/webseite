@@ -1790,3 +1790,18 @@ svg.icon, .tile .icon, .card > .icon, .hero-points .icon, .contact-row .icon, .i
 /* Ausschnitte der App-Ansichten ragen über den Rand, ohne seitliches Scrollen auszulösen */
 main { overflow-x: clip; }
 @media (min-width: 1025px) { .nav-panel { background: #fff; } }
+
+/* Kontakt: Formular direkt neben der Überschrift ------------------------- */
+.kontakt { padding: 40px 0 56px; }
+.kontakt__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.02fr); grid-template-areas: "kopf form" "ablauf form"; grid-template-rows: auto 1fr; gap: 32px 56px; align-items: start; }
+.kontakt__kopf { grid-area: kopf; }
+.kontakt__ablauf { grid-area: ablauf; }
+.kontakt .form-card { grid-area: form; }
+.kontakt .form-card h2 { margin-bottom: 18px; font-size: 1.5rem; }
+.kontakt h1 { font-size: clamp(2rem, 3.4vw, 3rem); }
+.kontakt .contact-row { margin-top: 28px; padding-top: 0; border-top: 0; gap: 14px 24px; grid-template-columns: repeat(2, minmax(0, auto)); justify-content: start; }
+.kontakt .nextsteps { margin-top: 0; }
+@media (max-width: 1024px) {
+  .kontakt__grid { grid-template-columns: minmax(0, 1fr); grid-template-areas: "kopf" "form" "ablauf"; }
+}
+@media (max-width: 560px) { .kontakt .contact-row { grid-template-columns: minmax(0, 1fr); } }
