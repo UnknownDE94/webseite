@@ -163,6 +163,69 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 
+  // --- Handy: Zeilen und Zusatzlisten einklappen ----------------------------
+  // Zeilen (.zeilen) zeigen am Handy nur die Überschrift, Listen mit
+  // data-klapp="Beschriftung" stehen hinter einem Knopf. Ab 721 px ist alles offen.
+  (function () {
+    var klein = window.matchMedia("(max-width: 720px)");
+    var nummer = 0;
+    var knopf = function (klasse, ziel, inhalt) {
+      var button = document.createElement("button");
+      if (!inhalt.id) {
+        nummer += 1;
+        inhalt.id = "klapp-" + nummer;
+      }
+      button.type = "button";
+      button.className = klasse;
+      button.setAttribute("aria-expanded", "false");
+      button.setAttribute("aria-controls", inhalt.id);
+      button.addEventListener("click", function () {
+        var offen = ziel.classList.toggle("ist-offen");
+        button.setAttribute("aria-expanded", offen ? "true" : "false");
+      });
+      return button;
+    };
+    var anpassen = function () {
+      each(".zeilen > li", function (zeile) {
+        var titel = zeile.querySelector("strong");
+        var text = zeile.querySelector("span");
+        var alt = titel && titel.querySelector(".klapp__zeile");
+        if (!titel || !text) {
+          return;
+        }
+        if (klein.matches && !alt) {
+          var neu = knopf("klapp__zeile", zeile, text);
+          while (titel.firstChild) {
+            neu.appendChild(titel.firstChild);
+          }
+          titel.appendChild(neu);
+        } else if (!klein.matches && alt) {
+          while (alt.firstChild) {
+            titel.insertBefore(alt.firstChild, alt);
+          }
+          titel.removeChild(alt);
+          zeile.classList.remove("ist-offen");
+        }
+      });
+      each("[data-klapp]", function (liste) {
+        var davor = liste.previousElementSibling;
+        var da = davor && davor.classList.contains("klapp__mehr");
+        if (klein.matches && !da) {
+          var mehr = knopf("klapp__mehr", liste, liste);
+          mehr.textContent = liste.getAttribute("data-klapp");
+          liste.parentNode.insertBefore(mehr, liste);
+        } else if (!klein.matches && da) {
+          davor.parentNode.removeChild(davor);
+          liste.classList.remove("ist-offen");
+        }
+      });
+    };
+    anpassen();
+    if (klein.addEventListener) {
+      klein.addEventListener("change", anpassen);
+    }
+  })();
+
   // --- Reiter ([data-tabs]) ------------------------------------------------
   each("[data-tabs]", function (group) {
     var tabs = Array.prototype.slice.call(group.querySelectorAll('[role="tab"]'));
